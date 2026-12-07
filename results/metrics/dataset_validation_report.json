@@ -1,0 +1,36 @@
+{
+  "status": "PASS",
+  "source": "C:\\SmartAdder_Project\\data\\raw\\smartadder_master.csv",
+  "source_sha256": "7352a2f847de66006ec948f5d4555fe50a45f1286c86569b742658c0bb0767a2",
+  "rows": 2018,
+  "columns": 14,
+  "expected_configurations": 2018,
+  "observed_unique_configurations": 2018,
+  "architecture_counts": {
+    "AMA2": 658,
+    "CLA": 15,
+    "LOA": 658,
+    "RCA": 29,
+    "TRUNC": 658
+  },
+  "missing_configurations": 0,
+  "unexpected_configurations": 0,
+  "missing_values": 0,
+  "duplicate_rows_beyond_first": 0,
+  "duplicate_configuration_rows_beyond_first": 0,
+  "blocking_issues": 0,
+  "issues_by_check": {},
+  "shared_hardware_signature_groups": 62,
+  "rows_in_shared_hardware_signatures": 685,
+  "timing_violations_10ns": 1056,
+  "warnings": [
+    "62 shared hardware metric signatures involving 685 rows; investigate grouped ML splits."
+  ],
+  "validated_dataset": "C:\\SmartAdder_Project\\data\\processed\\smartadder_validated.csv",
+  "limitations": [
+    "CSV checks do not independently verify synthesis logs or formal proofs.",
+    "Power and timing are synthesis-level estimates; error metrics are sampled.",
+    "Architecture naming against original publications and hardware equivalence require independent checks."
+  ],
+  "validated_sha256": "7352a2f847de66006ec948f5d4555fe50a45f1286c86569b742658c0bb0767a2"
+}

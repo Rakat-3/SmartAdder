@@ -1,0 +1,57 @@
+{
+  "status": "FEATURE_ENGINEERING_COMPLETED",
+  "source": "C:\\SmartAdder_Project\\data\\processed\\smartadder_validated.csv",
+  "sha256": "7352a2f847de66006ec948f5d4555fe50a45f1286c86569b742658c0bb0767a2",
+  "rows": 2018,
+  "baseline_features": [
+    "Architecture",
+    "Bit_Width",
+    "Approx_Bits",
+    "Approx_Ratio"
+  ],
+  "expanded_features": [
+    "Architecture",
+    "Bit_Width",
+    "Approx_Bits",
+    "Approx_Ratio",
+    "Exact_Bits"
+  ],
+  "targets": [
+    "Area_um2",
+    "Power_uW",
+    "Delay_ns",
+    "Error_Rate_pct",
+    "MED",
+    "NMED",
+    "Max_Observed_Error"
+  ],
+  "development_rows": 1621,
+  "test_rows": 397,
+  "test_fraction": 0.19672943508424182,
+  "leakage_groups": 1395,
+  "largest_group": 29,
+  "primary_group_overlap": 0,
+  "cv_group_overlap": 0,
+  "cv_folds": 5,
+  "cv_missing_architectures": 0,
+  "width_challenge": {
+    "development": 1094,
+    "purged": 567,
+    "test": 357
+  },
+  "width_challenge_group_overlap": 0,
+  "held_widths": [
+    16,
+    40,
+    64
+  ],
+  "output_directory": "C:\\SmartAdder_Project\\data\\processed\\ml",
+  "sklearn_version": "1.9.1",
+  "limitations": [
+    "Signature/proxy grouping is not a netlist-equivalence proof.",
+    "Shared approximation levels and random inputs may induce further dependence.",
+    "EDA previously viewed full dataset; test is not a prospectively blinded external dataset.",
+    "Only one synthesis corner; no physical chip validation.",
+    "No fitted preprocessing or model training performed."
+  ]
+}

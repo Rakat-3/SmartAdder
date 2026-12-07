@@ -1,0 +1,313 @@
+Evaluation,Subset,Target,From,To,Contrast,Loss,Before,After,Loss_Reduction_pct
+primary_holdout,all,Area_um2,M1,M2,Architecture features,MAE,7.598702535684289,6.582903576826269,13.368057955785522
+primary_holdout,all,Area_um2,M2,M2S,Generic scale package,MAE,6.582903576826269,6.065509790092399,7.859659201985679
+primary_holdout,all,Area_um2,M2S,M4,Analytical hybrid package,MAE,6.065509790092399,5.854954156171305,3.4713592296070823
+primary_holdout,all,Area_um2,M4,M5,Final reconciliation,MAE,5.854954156171305,5.854954156171305,0.0
+primary_holdout,all,Area_um2,M1,M5,Full framework vs conventional,MAE,7.598702535684289,5.854954156171305,22.94797528030821
+primary_holdout,approximate_only,Area_um2,M1,M2,Architecture features,MAE,7.116307491408931,5.62760522336779,20.91958884348881
+primary_holdout,approximate_only,Area_um2,M2,M2S,Generic scale package,MAE,5.62760522336779,5.232439931271533,7.021908545670406
+primary_holdout,approximate_only,Area_um2,M2S,M4,Analytical hybrid package,MAE,5.232439931271533,4.91493718213061,6.067967397836263
+primary_holdout,approximate_only,Area_um2,M4,M5,Final reconciliation,MAE,4.91493718213061,4.91493718213061,0.0
+primary_holdout,approximate_only,Area_um2,M1,M5,Full framework vs conventional,MAE,7.116307491408931,4.91493718213061,30.934165112116027
+primary_holdout,all,Power_uW,M1,M2,Architecture features,MAE,0.7487231318219958,0.53451595298068,28.60966487305513
+primary_holdout,all,Power_uW,M2,M2S,Generic scale package,MAE,0.53451595298068,0.5504418555835346,-2.9794999595513074
+primary_holdout,all,Power_uW,M2S,M4,Analytical hybrid package,MAE,0.5504418555835346,0.5343159109991634,2.9296363313934
+primary_holdout,all,Power_uW,M4,M5,Final reconciliation,MAE,0.5343159109991634,0.5343159109991634,0.0
+primary_holdout,all,Power_uW,M1,M5,Full framework vs conventional,MAE,0.7487231318219958,0.5343159109991634,28.636382623985277
+primary_holdout,approximate_only,Power_uW,M1,M2,Architecture features,MAE,0.710568513745702,0.4568994845360738,35.6994468939291
+primary_holdout,approximate_only,Power_uW,M2,M2S,Generic scale package,MAE,0.4568994845360738,0.4774946305841839,-4.5075879367694975
+primary_holdout,approximate_only,Power_uW,M2S,M4,Analytical hybrid package,MAE,0.4774946305841839,0.4501097508591102,5.735117836104265
+primary_holdout,approximate_only,Power_uW,M4,M5,Final reconciliation,MAE,0.4501097508591102,0.4501097508591102,0.0
+primary_holdout,approximate_only,Power_uW,M1,M5,Full framework vs conventional,MAE,0.710568513745702,0.4501097508591102,36.65498229208122
+primary_holdout,all,Delay_ns,M1,M2,Architecture features,MAE,0.20453581654072328,0.1166283249370312,42.97902102939982
+primary_holdout,all,Delay_ns,M2,M2S,Generic scale package,MAE,0.1166283249370312,0.11860821368598058,-1.6976054059066266
+primary_holdout,all,Delay_ns,M2S,M4,Analytical hybrid package,MAE,0.11860821368598058,0.12258101385390786,-3.3495152186048514
+primary_holdout,all,Delay_ns,M4,M5,Final reconciliation,MAE,0.12258101385390786,0.12258101385390786,0.0
+primary_holdout,all,Delay_ns,M1,M5,Full framework vs conventional,MAE,0.20453581654072328,0.12258101385390786,40.068680426197204
+primary_holdout,approximate_only,Delay_ns,M1,M2,Architecture features,MAE,0.1894377792096231,0.09965880584192792,47.39232783570056
+primary_holdout,approximate_only,Delay_ns,M2,M2S,Generic scale package,MAE,0.09965880584192792,0.10161326245704708,-1.9611479373124183
+primary_holdout,approximate_only,Delay_ns,M2S,M4,Analytical hybrid package,MAE,0.10161326245704708,0.10293697164948812,-1.3026933300174142
+primary_holdout,approximate_only,Delay_ns,M4,M5,Final reconciliation,MAE,0.10293697164948812,0.10293697164948812,0.0
+primary_holdout,approximate_only,Delay_ns,M1,M5,Full framework vs conventional,MAE,0.1894377792096231,0.10293697164948812,45.6618568487425
+primary_holdout,all,Error_Rate_pct,M1,M2,Architecture features,MAE,0.004649034424908762,0.018953190596148976,-307.68015170205877
+primary_holdout,all,Error_Rate_pct,M2,M2S,Generic scale package,MAE,0.018953190596148976,0.008132241813638608,57.0930193922549
+primary_holdout,all,Error_Rate_pct,M2S,M4,Analytical hybrid package,MAE,0.008132241813638608,0.000285054576057454,96.49476020770328
+primary_holdout,all,Error_Rate_pct,M3,M4,ML vs analytical reference,MAE,0.08630503945822125,0.000285054576057454,99.66971270988707
+primary_holdout,all,Error_Rate_pct,M4,M5,Final reconciliation,MAE,0.000285054576057454,0.000285054576057454,0.0
+primary_holdout,all,Error_Rate_pct,M1,M5,Full framework vs conventional,MAE,0.004649034424908762,0.000285054576057454,93.86852085821997
+primary_holdout,approximate_only,Error_Rate_pct,M1,M2,Architecture features,MAE,0.004756872852290666,0.01939282646049264,-307.6801517020588
+primary_holdout,approximate_only,Error_Rate_pct,M2,M2S,Generic scale package,MAE,0.01939282646049264,0.008320876288697236,57.09301939225491
+primary_holdout,approximate_only,Error_Rate_pct,M2S,M4,Analytical hybrid package,MAE,0.008320876288697236,0.00029166666673919906,96.49476020770325
+primary_holdout,approximate_only,Error_Rate_pct,M3,M4,ML vs analytical reference,MAE,0.08830696047658206,0.00029166666673919906,99.66971270988705
+primary_holdout,approximate_only,Error_Rate_pct,M4,M5,Final reconciliation,MAE,0.00029166666673919906,0.00029166666673919906,0.0
+primary_holdout,approximate_only,Error_Rate_pct,M1,M5,Full framework vs conventional,MAE,0.004756872852290666,0.00029166666673919906,93.86852085821997
+primary_holdout,all,MED,M1,M2,Architecture features,Log1p_MAE,0.004758263442279159,0.01728335026991676,-263.228107892198
+primary_holdout,all,MED,M2,M2S,Generic scale package,Log1p_MAE,0.01728335026991676,0.000675394334746633,96.09222561483223
+primary_holdout,all,MED,M2S,M4,Analytical hybrid package,Log1p_MAE,0.000675394334746633,0.0002677918187194168,60.35030130658765
+primary_holdout,all,MED,M3,M4,ML vs analytical reference,Log1p_MAE,0.0042258919910105955,0.0002677918187194168,93.66306996749871
+primary_holdout,all,MED,M4,M5,Final reconciliation,Log1p_MAE,0.0002677918187194168,0.00026779181871941233,1.6599569503085264e-12
+primary_holdout,all,MED,M1,M5,Full framework vs conventional,Log1p_MAE,0.004758263442279159,0.00026779181871941233,94.37206825624722
+primary_holdout,approximate_only,MED,M1,M2,Architecture features,Log1p_MAE,0.004868635532435119,0.01768425272463132,-263.22810789219795
+primary_holdout,approximate_only,MED,M2,M2S,Generic scale package,Log1p_MAE,0.01768425272463132,0.0006910606981814777,96.09222561483222
+primary_holdout,approximate_only,MED,M2S,M4,Analytical hybrid package,Log1p_MAE,0.0006910606981814777,0.0002740034846175476,60.35030130658765
+primary_holdout,approximate_only,MED,M3,M4,ML vs analytical reference,Log1p_MAE,0.004323915258843316,0.0002740034846175476,93.66306996749871
+primary_holdout,approximate_only,MED,M4,M5,Final reconciliation,Log1p_MAE,0.0002740034846175476,0.000274003484617543,1.6618946035650149e-12
+primary_holdout,approximate_only,MED,M1,M5,Full framework vs conventional,Log1p_MAE,0.004868635532435119,0.000274003484617543,94.37206825624722
+primary_holdout,all,NMED,M1,M2,Architecture features,MAE,0.0008833661707799351,4.23855141820218e-05,95.20181827377438
+primary_holdout,all,NMED,M2,M2S,Generic scale package,MAE,4.23855141820218e-05,5.836685064196716e-05,-37.70471296234503
+primary_holdout,all,NMED,M2S,M4,Analytical hybrid package,MAE,5.836685064196716e-05,3.5716009588249374e-06,93.88077150036108
+primary_holdout,all,NMED,M3,M4,ML vs analytical reference,MAE,1.3695234135751221e-05,3.5716009588249374e-06,73.92084776775505
+primary_holdout,all,NMED,M4,M5,Final reconciliation,MAE,3.5716009588249374e-06,3.5716009588249374e-06,0.0
+primary_holdout,all,NMED,M1,M5,Full framework vs conventional,MAE,0.0008833661707799351,3.5716009588249374e-06,99.5956828462571
+primary_holdout,approximate_only,NMED,M1,M2,Architecture features,MAE,0.0009038566231949338,4.336868332541921e-05,95.20181827377438
+primary_holdout,approximate_only,NMED,M2,M2S,Generic scale package,MAE,4.336868332541921e-05,5.972072088881691e-05,-37.70471296234502
+primary_holdout,approximate_only,NMED,M2S,M4,Analytical hybrid package,MAE,5.972072088881691e-05,3.6544473728182986e-06,93.88077150036108
+primary_holdout,approximate_only,NMED,M3,M4,ML vs analytical reference,MAE,1.4012907092508336e-05,3.6544473728182986e-06,73.92084776775506
+primary_holdout,approximate_only,NMED,M4,M5,Final reconciliation,MAE,3.6544473728182986e-06,3.6544473728182986e-06,0.0
+primary_holdout,approximate_only,NMED,M1,M5,Full framework vs conventional,MAE,0.0009038566231949338,3.6544473728182986e-06,99.5956828462571
+primary_holdout,all,Max_Observed_Error,M1,M2,Architecture features,Log1p_MAE,0.0048029682310382115,0.019633125909624922,-308.7706802378957
+primary_holdout,all,Max_Observed_Error,M2,M2S,Generic scale package,Log1p_MAE,0.019633125909624922,0.00045705041513475445,97.6720445983047
+primary_holdout,all,Max_Observed_Error,M2S,M4,Analytical hybrid package,Log1p_MAE,0.00045705041513475445,0.00017458470234787187,61.80187205466201
+primary_holdout,all,Max_Observed_Error,M3,M4,ML vs analytical reference,Log1p_MAE,0.0054307060344742095,0.00017458470234787187,96.78523011115672
+primary_holdout,all,Max_Observed_Error,M4,M5,Final reconciliation,Log1p_MAE,0.00017458470234787187,0.00017083990433055377,2.1449748843723655
+primary_holdout,all,Max_Observed_Error,M1,M5,Full framework vs conventional,Log1p_MAE,0.0048029682310382115,0.00017083990433055377,96.44303488774847
+primary_holdout,approximate_only,Max_Observed_Error,M1,M2,Architecture features,Log1p_MAE,0.004914377287943737,0.020088533469384266,-308.77068023789576
+primary_holdout,approximate_only,Max_Observed_Error,M2,M2S,Generic scale package,Log1p_MAE,0.020088533469384266,0.0004676521000219008,97.6720445983047
+primary_holdout,approximate_only,Max_Observed_Error,M2S,M4,Analytical hybrid package,Log1p_MAE,0.0004676521000219008,0.0001786343475054256,61.80187205466201
+primary_holdout,approximate_only,Max_Observed_Error,M3,M4,ML vs analytical reference,Log1p_MAE,0.005556676019809952,0.0001786343475054256,96.78523011115672
+primary_holdout,approximate_only,Max_Observed_Error,M4,M5,Final reconciliation,Log1p_MAE,0.0001786343475054256,0.0001748026856165718,2.14497488437236
+primary_holdout,approximate_only,Max_Observed_Error,M1,M5,Full framework vs conventional,Log1p_MAE,0.004914377287943737,0.0001748026856165718,96.44303488774845
+unseen_width_supported,all,Area_um2,M1,M2,Architecture features,MAE,34.31789952180044,16.020991279887628,53.31593278396804
+unseen_width_supported,all,Area_um2,M2,M2S,Generic scale package,MAE,16.020991279887628,16.580115780590816,-3.489949472758902
+unseen_width_supported,all,Area_um2,M2S,M4,Analytical hybrid package,MAE,16.580115780590816,15.896179240506479,4.125040796669069
+unseen_width_supported,all,Area_um2,M4,M5,Final reconciliation,MAE,15.896179240506479,15.896179240506479,0.0
+unseen_width_supported,all,Area_um2,M1,M5,Full framework vs conventional,MAE,34.31789952180044,15.896179240506479,53.679626486439155
+unseen_width_supported,approximate_only,Area_um2,M1,M2,Architecture features,MAE,33.26316091168106,14.654100740740867,55.94495430049533
+unseen_width_supported,approximate_only,Area_um2,M2,M2S,Generic scale package,MAE,14.654100740740867,15.110289686609766,-3.113046333853955
+unseen_width_supported,approximate_only,Area_um2,M2S,M4,Analytical hybrid package,MAE,15.110289686609766,14.596754074074207,3.3985821793386086
+unseen_width_supported,approximate_only,Area_um2,M4,M5,Final reconciliation,MAE,14.596754074074207,14.596754074074207,0.0
+unseen_width_supported,approximate_only,Area_um2,M1,M5,Full framework vs conventional,MAE,33.26316091168106,14.596754074074207,56.11735723844499
+unseen_width_supported,all,Power_uW,M1,M2,Architecture features,MAE,3.0265471167369906,1.3736230661040814,54.6141853035143
+unseen_width_supported,all,Power_uW,M2,M2S,Generic scale package,MAE,1.3736230661040814,1.3493185654008468,1.7693719116240398
+unseen_width_supported,all,Power_uW,M2S,M4,Analytical hybrid package,MAE,1.3493185654008468,1.3552710970464183,-0.44115094820496925
+unseen_width_supported,all,Power_uW,M4,M5,Final reconciliation,MAE,1.3552710970464183,1.3552710970464183,0.0
+unseen_width_supported,all,Power_uW,M1,M5,Full framework vs conventional,MAE,3.0265471167369906,1.3552710970464183,55.220551844321655
+unseen_width_supported,approximate_only,Power_uW,M1,M2,Architecture features,MAE,2.9647685185185186,1.2756068376068401,56.97448790220375
+unseen_width_supported,approximate_only,Power_uW,M2,M2S,Generic scale package,MAE,1.2756068376068401,1.2507877492877524,1.9456691189936484
+unseen_width_supported,approximate_only,Power_uW,M2S,M4,Analytical hybrid package,MAE,1.2507877492877524,1.2607019230769279,-0.7926343853960028
+unseen_width_supported,approximate_only,Power_uW,M4,M5,Final reconciliation,MAE,1.2607019230769279,1.2607019230769279,0.0
+unseen_width_supported,approximate_only,Power_uW,M1,M5,Full framework vs conventional,MAE,2.9647685185185186,1.2607019230769279,57.47722241374531
+unseen_width_supported,all,Delay_ns,M1,M2,Architecture features,MAE,0.44727343178621815,0.24763632559775234,44.63424205439632
+unseen_width_supported,all,Delay_ns,M2,M2S,Generic scale package,MAE,0.24763632559775234,0.2501899120956414,-1.0311841333153093
+unseen_width_supported,all,Delay_ns,M2S,M4,Analytical hybrid package,MAE,0.2501899120956414,0.23770622362869542,4.989684980653324
+unseen_width_supported,all,Delay_ns,M4,M5,Final reconciliation,MAE,0.23770622362869542,0.23770622362869542,0.0
+unseen_width_supported,all,Delay_ns,M1,M5,Full framework vs conventional,MAE,0.44727343178621815,0.23770622362869542,46.85438330656065
+unseen_width_supported,approximate_only,Delay_ns,M1,M2,Architecture features,MAE,0.43518843660968815,0.23098836894587166,46.92221816706023
+unseen_width_supported,approximate_only,Delay_ns,M2,M2S,Generic scale package,MAE,0.23098836894587166,0.23378406695156842,-1.2103198175973475
+unseen_width_supported,approximate_only,Delay_ns,M2S,M4,Analytical hybrid package,MAE,0.23378406695156842,0.222447090455844,4.849336673603613
+unseen_width_supported,approximate_only,Delay_ns,M4,M5,Final reconciliation,MAE,0.222447090455844,0.222447090455844,0.0
+unseen_width_supported,approximate_only,Delay_ns,M1,M5,Full framework vs conventional,MAE,0.43518843660968815,0.222447090455844,48.884880262718845
+unseen_width_supported,all,Error_Rate_pct,M1,M2,Architecture features,MAE,0.008347749648457232,0.06661462728553412,-697.9950296885739
+unseen_width_supported,all,Error_Rate_pct,M2,M2S,Generic scale package,MAE,0.06661462728553412,0.0338080168776788,49.24835842319503
+unseen_width_supported,all,Error_Rate_pct,M2S,M4,Analytical hybrid package,MAE,0.0338080168776788,0.0037545710267942434,88.89443577723384
+unseen_width_supported,all,Error_Rate_pct,M3,M4,ML vs analytical reference,MAE,0.10181475789238603,0.0037545710267942434,96.31235087671409
+unseen_width_supported,all,Error_Rate_pct,M4,M5,Final reconciliation,MAE,0.0037545710267942434,0.0037545710267942434,0.0
+unseen_width_supported,all,Error_Rate_pct,M1,M5,Full framework vs conventional,MAE,0.008347749648457232,0.0037545710267942434,55.02295606711043
+unseen_width_supported,approximate_only,Error_Rate_pct,M1,M2,Architecture features,MAE,0.00845477207984771,0.067468660968682,-697.9950296885739
+unseen_width_supported,approximate_only,Error_Rate_pct,M2,M2S,Generic scale package,MAE,0.067468660968682,0.0342414529914952,49.248358423195036
+unseen_width_supported,approximate_only,Error_Rate_pct,M2S,M4,Analytical hybrid package,MAE,0.0342414529914952,0.0038027065527787853,88.89443577723384
+unseen_width_supported,approximate_only,Error_Rate_pct,M3,M4,ML vs analytical reference,MAE,0.10312007530126278,0.0038027065527787853,96.3123508767141
+unseen_width_supported,approximate_only,Error_Rate_pct,M4,M5,Final reconciliation,MAE,0.0038027065527787853,0.0038027065527787853,0.0
+unseen_width_supported,approximate_only,Error_Rate_pct,M1,M5,Full framework vs conventional,MAE,0.00845477207984771,0.0038027065527787853,55.02295606711043
+unseen_width_supported,all,MED,M1,M2,Architecture features,Log1p_MAE,0.01974817755451495,0.05806973635538292,-194.05111532485014
+unseen_width_supported,all,MED,M2,M2S,Generic scale package,Log1p_MAE,0.05806973635538292,0.0010024189411980914,98.27376701856652
+unseen_width_supported,all,MED,M2S,M4,Analytical hybrid package,Log1p_MAE,0.0010024189411980914,0.00039797815828483294,60.29822044172775
+unseen_width_supported,all,MED,M3,M4,ML vs analytical reference,Log1p_MAE,0.005263932456285264,0.00039797815828483294,92.43952764231165
+unseen_width_supported,all,MED,M4,M5,Final reconciliation,Log1p_MAE,0.00039797815828483294,0.0003979781582848301,7.083116472047209e-13
+unseen_width_supported,all,MED,M1,M5,Full framework vs conventional,Log1p_MAE,0.01974817755451495,0.0003979781582848301,97.98473475749239
+unseen_width_supported,approximate_only,MED,M1,M2,Architecture features,Log1p_MAE,0.02000135931803437,0.05881422015481091,-194.0511153248502
+unseen_width_supported,approximate_only,MED,M2,M2S,Generic scale package,Log1p_MAE,0.05881422015481091,0.0010152704660852463,98.2737670185665
+unseen_width_supported,approximate_only,MED,M2S,M4,Analytical hybrid package,Log1p_MAE,0.0010152704660852463,0.0004030804423654077,60.29822044172776
+unseen_width_supported,approximate_only,MED,M3,M4,ML vs analytical reference,Log1p_MAE,0.0053314187698273825,0.0004030804423654077,92.43952764231166
+unseen_width_supported,approximate_only,MED,M4,M5,Final reconciliation,Log1p_MAE,0.0004030804423654077,0.0004030804423654049,6.993456769869396e-13
+unseen_width_supported,approximate_only,MED,M1,M5,Full framework vs conventional,Log1p_MAE,0.02000135931803437,0.0004030804423654049,97.98473475749238
+unseen_width_supported,all,NMED,M1,M2,Architecture features,MAE,0.0020323774371304696,2.6689832246387045e-05,98.6867679320397
+unseen_width_supported,all,NMED,M2,M2S,Generic scale package,MAE,2.6689832246387045e-05,2.9007710135232016e-05,-8.68449777970687
+unseen_width_supported,all,NMED,M2S,M4,Analytical hybrid package,MAE,2.9007710135232016e-05,8.081098697035832e-06,72.14154905932841
+unseen_width_supported,all,NMED,M3,M4,ML vs analytical reference,MAE,1.291677815424075e-05,8.081098697035832e-06,37.437195246844894
+unseen_width_supported,all,NMED,M4,M5,Final reconciliation,MAE,8.081098697035832e-06,8.081098697035832e-06,0.0
+unseen_width_supported,all,NMED,M1,M5,Full framework vs conventional,MAE,0.0020323774371304696,8.081098697035832e-06,99.6023819911893
+unseen_width_supported,approximate_only,NMED,M1,M2,Architecture features,MAE,0.0020584335581193217,2.7032009582879186e-05,98.68676793203969
+unseen_width_supported,approximate_only,NMED,M2,M2S,Generic scale package,MAE,2.7032009582879186e-05,2.9379603854914474e-05,-8.684497779706858
+unseen_width_supported,approximate_only,NMED,M2S,M4,Analytical hybrid package,MAE,2.9379603854914474e-05,8.18470252648501e-06,72.14154905932841
+unseen_width_supported,approximate_only,NMED,M3,M4,ML vs analytical reference,MAE,1.3082377874166913e-05,8.18470252648501e-06,37.4371952468449
+unseen_width_supported,approximate_only,NMED,M4,M5,Final reconciliation,MAE,8.18470252648501e-06,8.18470252648501e-06,0.0
+unseen_width_supported,approximate_only,NMED,M1,M5,Full framework vs conventional,MAE,0.0020584335581193217,8.18470252648501e-06,99.6023819911893
+unseen_width_supported,all,Max_Observed_Error,M1,M2,Architecture features,Log1p_MAE,0.01998112229773305,0.06697878240000475,-235.2103120233832
+unseen_width_supported,all,Max_Observed_Error,M2,M2S,Generic scale package,Log1p_MAE,0.06697878240000475,0.00042856108657364657,99.36015396037773
+unseen_width_supported,all,Max_Observed_Error,M2S,M4,Analytical hybrid package,Log1p_MAE,0.00042856108657364657,0.0001686973101835138,60.6363443932225
+unseen_width_supported,all,Max_Observed_Error,M3,M4,ML vs analytical reference,Log1p_MAE,0.0052008453099176965,0.0001686973101835138,96.75634824473978
+unseen_width_supported,all,Max_Observed_Error,M4,M5,Final reconciliation,Log1p_MAE,0.0001686973101835138,0.00016585275372783643,1.6861895738485486
+unseen_width_supported,all,Max_Observed_Error,M1,M5,Full framework vs conventional,Log1p_MAE,0.01998112229773305,0.00016585275372783643,99.16995276212961
+unseen_width_supported,approximate_only,Max_Observed_Error,M1,M2,Architecture features,Log1p_MAE,0.02023729053231937,0.06783748473846636,-235.21031202338324
+unseen_width_supported,approximate_only,Max_Observed_Error,M2,M2S,Generic scale package,Log1p_MAE,0.06783748473846636,0.00043405545947843694,99.36015396037774
+unseen_width_supported,approximate_only,Max_Observed_Error,M2S,M4,Analytical hybrid package,Log1p_MAE,0.00043405545947843694,0.00017086009621150754,60.6363443932225
+unseen_width_supported,approximate_only,Max_Observed_Error,M3,M4,ML vs analytical reference,Log1p_MAE,0.005267522813891,0.00017086009621150754,96.75634824473978
+unseen_width_supported,approximate_only,Max_Observed_Error,M4,M5,Final reconciliation,Log1p_MAE,0.00017086009621150754,0.00016797907108332153,1.686189573848529
+unseen_width_supported,approximate_only,Max_Observed_Error,M1,M5,Full framework vs conventional,Log1p_MAE,0.02023729053231937,0.00016797907108332153,99.16995276212963
+fresh,all,Area_um2,M1,M2,Architecture features,MAE,3.902505833333038,3.9790766666666677,-1.9620940135336729
+fresh,all,Area_um2,M2,M2S,Generic scale package,MAE,3.9790766666666677,3.2697374999998807,17.82672780871576
+fresh,all,Area_um2,M2S,M4,Analytical hybrid package,MAE,3.2697374999998807,3.7474091666667704,-14.608868958652096
+fresh,all,Area_um2,M4,M5,Final reconciliation,MAE,3.7474091666667704,3.7474091666667704,0.0
+fresh,all,Area_um2,M1,M5,Full framework vs conventional,MAE,3.902505833333038,3.7474091666667704,3.9742840444085394
+fresh,approximate_only,Area_um2,M1,M2,Architecture features,MAE,4.088025679012141,2.7005066666667257,33.94105422255334
+fresh,approximate_only,Area_um2,M2,M2S,Generic scale package,MAE,2.7005066666667257,1.7308266666665852,35.907335907340325
+fresh,approximate_only,Area_um2,M2S,M4,Analytical hybrid package,MAE,1.7308266666665852,2.4491081481483232,-41.499330655973935
+fresh,approximate_only,Area_um2,M4,M5,Final reconciliation,MAE,2.4491081481483232,2.4491081481483232,0.0
+fresh,approximate_only,Area_um2,M1,M5,Full framework vs conventional,MAE,4.088025679012141,2.4491081481483232,40.0906858114418
+fresh,unmatched_signature,Area_um2,M1,M2,Architecture features,MAE,3.638211555555385,2.779054222222093,23.614826136797827
+fresh,unmatched_signature,Area_um2,M2,M2S,Generic scale package,MAE,2.779054222222093,2.4599982222217895,11.480740370196548
+fresh,unmatched_signature,Area_um2,M2S,M4,Analytical hybrid package,MAE,2.4599982222217895,3.6632355555556577,-48.91212206841124
+fresh,unmatched_signature,Area_um2,M4,M5,Final reconciliation,MAE,3.6632355555556577,3.6632355555556577,0.0
+fresh,unmatched_signature,Area_um2,M1,M5,Full framework vs conventional,MAE,3.638211555555385,3.6632355555556577,-0.6878104700113524
+fresh,matched_signature,Area_um2,M1,M2,Architecture features,MAE,4.135706666666261,5.037920000000116,-21.81521577934147
+fresh,matched_signature,Area_um2,M2,M2S,Generic scale package,MAE,5.037920000000116,3.9842133333334906,20.915510104697994
+fresh,matched_signature,Area_um2,M2S,M4,Analytical hybrid package,MAE,3.9842133333334906,3.821680000000105,4.079433497538097
+fresh,matched_signature,Area_um2,M4,M5,Final reconciliation,MAE,3.821680000000105,3.821680000000105,0.0
+fresh,matched_signature,Area_um2,M1,M5,Full framework vs conventional,MAE,4.135706666666261,3.821680000000105,7.593059469067436
+fresh,all,Power_uW,M1,M2,Architecture features,MAE,0.3601302083333311,0.324713541666665,9.834405958492924
+fresh,all,Power_uW,M2,M2S,Generic scale package,MAE,0.324713541666665,0.3804427083333519,-17.162563156634768
+fresh,all,Power_uW,M2S,M4,Analytical hybrid package,MAE,0.3804427083333519,0.38130208333335613,-0.22588815114080513
+fresh,all,Power_uW,M4,M5,Final reconciliation,MAE,0.38130208333335613,0.38130208333335613,0.0
+fresh,all,Power_uW,M1,M5,Full framework vs conventional,MAE,0.3601302083333311,0.38130208333335613,-5.878950032547304
+fresh,approximate_only,Power_uW,M1,M2,Architecture features,MAE,0.32243827160493554,0.23231481481480867,27.95060783000034
+fresh,approximate_only,Power_uW,M2,M2S,Generic scale package,MAE,0.23231481481480867,0.29138888888890757,-25.428457552821243
+fresh,approximate_only,Power_uW,M2S,M4,Analytical hybrid package,MAE,0.29138888888890757,0.2882407407407643,1.0803940260548262
+fresh,approximate_only,Power_uW,M4,M5,Final reconciliation,MAE,0.2882407407407643,0.2882407407407643,0.0
+fresh,approximate_only,Power_uW,M1,M5,Full framework vs conventional,MAE,0.32243827160493554,0.2882407407407643,10.605915573840896
+fresh,unmatched_signature,Power_uW,M1,M2,Architecture features,MAE,0.26761111111109487,0.3047222222222373,-13.867552418530304
+fresh,unmatched_signature,Power_uW,M2,M2S,Generic scale package,MAE,0.3047222222222373,0.39600000000002566,-29.954421148589034
+fresh,unmatched_signature,Power_uW,M2S,M4,Analytical hybrid package,MAE,0.39600000000002566,0.4290000000000179,-8.333333333330838
+fresh,unmatched_signature,Power_uW,M4,M5,Final reconciliation,MAE,0.4290000000000179,0.4290000000000179,0.0
+fresh,unmatched_signature,Power_uW,M1,M5,Full framework vs conventional,MAE,0.26761111111109487,0.4290000000000179,-60.30724517336084
+fresh,matched_signature,Power_uW,M1,M2,Architecture features,MAE,0.44176470588236305,0.3423529411764541,22.503328894812434
+fresh,matched_signature,Power_uW,M2,M2S,Generic scale package,MAE,0.3423529411764541,0.36671568627452217,-7.116265750295141
+fresh,matched_signature,Power_uW,M2S,M4,Analytical hybrid package,MAE,0.36671568627452217,0.3392156862745369,7.498997460228316
+fresh,matched_signature,Power_uW,M4,M5,Final reconciliation,MAE,0.3392156862745369,0.3392156862745369,0.0
+fresh,matched_signature,Power_uW,M1,M5,Full framework vs conventional,MAE,0.44176470588236305,0.3392156862745369,23.21349312027969
+fresh,all,Delay_ns,M1,M2,Architecture features,MAE,0.07075864583333182,0.07079151041667295,-0.04644603207718758
+fresh,all,Delay_ns,M2,M2S,Generic scale package,MAE,0.07079151041667295,0.07116635416667427,-0.5295038173292609
+fresh,all,Delay_ns,M2S,M4,Analytical hybrid package,MAE,0.07116635416667427,0.07498218750000511,-5.361850242312561
+fresh,all,Delay_ns,M4,M5,Final reconciliation,MAE,0.07498218750000511,0.07498218750000511,0.0
+fresh,all,Delay_ns,M1,M5,Full framework vs conventional,MAE,0.07075864583333182,0.07498218750000511,-5.968940780214509
+fresh,approximate_only,Delay_ns,M1,M2,Architecture features,MAE,0.06723675925925832,0.05140759259259791,23.542429529693273
+fresh,approximate_only,Delay_ns,M2,M2S,Generic scale package,MAE,0.05140759259259791,0.05156243827161165,-0.30121169112291346
+fresh,approximate_only,Delay_ns,M2S,M4,Analytical hybrid package,MAE,0.05156243827161165,0.05731135802469557,-11.149433474811179
+fresh,approximate_only,Delay_ns,M4,M5,Final reconciliation,MAE,0.05731135802469557,0.05731135802469557,0.0
+fresh,approximate_only,Delay_ns,M1,M5,Full framework vs conventional,MAE,0.06723675925925832,0.05731135802469557,14.76186738312502
+fresh,unmatched_signature,Delay_ns,M1,M2,Architecture features,MAE,0.04398972222222224,0.00886511111111344,79.847312819277
+fresh,unmatched_signature,Delay_ns,M2,M2S,Generic scale package,MAE,0.00886511111111344,0.00948627777778229,-7.006868372920286
+fresh,unmatched_signature,Delay_ns,M2S,M4,Analytical hybrid package,MAE,0.00948627777778229,0.014979833333332268,-57.910549155711806
+fresh,unmatched_signature,Delay_ns,M4,M5,Final reconciliation,MAE,0.014979833333332268,0.014979833333332268,0.0
+fresh,unmatched_signature,Delay_ns,M1,M5,Full framework vs conventional,MAE,0.04398972222222224,0.014979833333332268,65.94696993616176
+fresh,matched_signature,Delay_ns,M1,M2,Architecture features,MAE,0.09437828431372261,0.12543245098040193,-32.90393218364962
+fresh,matched_signature,Delay_ns,M2,M2S,Generic scale package,MAE,0.12543245098040193,0.1255899509804025,-0.1255655922925148
+fresh,matched_signature,Delay_ns,M2S,M4,Analytical hybrid package,MAE,0.1255899509804025,0.12792544117648116,-1.8596155009592408
+fresh,matched_signature,Delay_ns,M4,M5,Final reconciliation,MAE,0.12792544117648116,0.12792544117648116,0.0
+fresh,matched_signature,Delay_ns,M1,M5,Full framework vs conventional,MAE,0.09437828431372261,0.12792544117648116,-35.545419273828436
+fresh,all,Error_Rate_pct,M1,M2,Architecture features,MAE,0.0980651041666376,0.11892708333330093,-21.273601189688744
+fresh,all,Error_Rate_pct,M2,M2S,Generic scale package,MAE,0.11892708333330093,0.09975781249996674,16.118507488837558
+fresh,all,Error_Rate_pct,M2S,M4,Analytical hybrid package,MAE,0.09975781249996674,0.09812499999997115,1.6367765682473525
+fresh,all,Error_Rate_pct,M3,M4,ML vs analytical reference,MAE,0.0870811266991316,0.09812499999997115,-12.682281131934058
+fresh,all,Error_Rate_pct,M4,M5,Final reconciliation,MAE,0.09812499999997115,0.09812499999997115,0.0
+fresh,all,Error_Rate_pct,M1,M5,Full framework vs conventional,MAE,0.0980651041666376,0.09812499999997115,-0.06107762169075661
+fresh,approximate_only,Error_Rate_pct,M1,M2,Architecture features,MAE,0.11622530864194086,0.14095061728391223,-21.273601189688765
+fresh,approximate_only,Error_Rate_pct,M2,M2S,Generic scale package,MAE,0.14095061728391223,0.11823148148144205,16.118507488837572
+fresh,approximate_only,Error_Rate_pct,M2S,M4,Analytical hybrid package,MAE,0.11823148148144205,0.1162962962962621,1.6367765682473487
+fresh,approximate_only,Error_Rate_pct,M3,M4,ML vs analytical reference,MAE,0.10320726127304486,0.1162962962962621,-12.68228113193405
+fresh,approximate_only,Error_Rate_pct,M4,M5,Final reconciliation,MAE,0.1162962962962621,0.1162962962962621,0.0
+fresh,approximate_only,Error_Rate_pct,M1,M5,Full framework vs conventional,MAE,0.11622530864194086,0.1162962962962621,-0.061077621690761474
+fresh,unmatched_signature,Error_Rate_pct,M1,M2,Architecture features,MAE,0.19851666666663165,0.24395555555550458,-22.889206056022644
+fresh,unmatched_signature,Error_Rate_pct,M2,M2S,Generic scale package,MAE,0.24395555555550458,0.19729999999995204,19.124612862090572
+fresh,unmatched_signature,Error_Rate_pct,M2S,M4,Analytical hybrid package,MAE,0.19729999999995204,0.19866666666663188,-0.6926845751039894
+fresh,unmatched_signature,Error_Rate_pct,M3,M4,ML vs analytical reference,MAE,0.17648250638533985,0.19866666666663188,-12.57017521773752
+fresh,unmatched_signature,Error_Rate_pct,M4,M5,Final reconciliation,MAE,0.19866666666663188,0.19866666666663188,0.0
+fresh,unmatched_signature,Error_Rate_pct,M1,M5,Full framework vs conventional,MAE,0.19851666666663165,0.19866666666663188,-0.07556040634720497
+fresh,matched_signature,Error_Rate_pct,M1,M2,Architecture features,MAE,0.009431372548995816,0.00860784313723888,8.731808731748373
+fresh,matched_signature,Error_Rate_pct,M2,M2S,Generic scale package,MAE,0.00860784313723888,0.013691176470567926,-59.05466970393254
+fresh,matched_signature,Error_Rate_pct,M2S,M4,Analytical hybrid package,MAE,0.013691176470567926,0.009411764705858746,31.25671321167088
+fresh,matched_signature,Error_Rate_pct,M3,M4,ML vs analytical reference,MAE,0.008197556387771369,0.009411764705858746,-14.811832461423036
+fresh,matched_signature,Error_Rate_pct,M4,M5,Final reconciliation,MAE,0.009411764705858746,0.009411764705858746,0.0
+fresh,matched_signature,Error_Rate_pct,M1,M5,Full framework vs conventional,MAE,0.009431372548995816,0.009411764705858746,0.20790020789877384
+fresh,all,MED,M1,M2,Architecture features,Log1p_MAE,0.0065368128734411765,0.009692972862578315,-48.28285664961433
+fresh,all,MED,M2,M2S,Generic scale package,Log1p_MAE,0.009692972862578315,0.006000447689316027,38.09486754593144
+fresh,all,MED,M2S,M4,Analytical hybrid package,Log1p_MAE,0.006000447689316027,0.006134535972781872,-2.2346379871720843
+fresh,all,MED,M3,M4,ML vs analytical reference,Log1p_MAE,0.004245740476267461,0.006134535972781872,-44.48683349988693
+fresh,all,MED,M4,M5,Final reconciliation,Log1p_MAE,0.006134535972781872,0.006134535972781872,0.0
+fresh,all,MED,M1,M5,Full framework vs conventional,Log1p_MAE,0.0065368128734411765,0.006134535972781872,6.154021974435584
+fresh,approximate_only,MED,M1,M2,Architecture features,Log1p_MAE,0.007747333775930283,0.011487967837129855,-48.28285664961434
+fresh,approximate_only,MED,M2,M2S,Generic scale package,Log1p_MAE,0.011487967837129855,0.007111641705856032,38.09486754593144
+fresh,approximate_only,MED,M2S,M4,Analytical hybrid package,Log1p_MAE,0.007111641705856032,0.0072705611529266636,-2.2346379871720856
+fresh,approximate_only,MED,M3,M4,ML vs analytical reference,Log1p_MAE,0.005031988712613287,0.0072705611529266636,-44.48683349988692
+fresh,approximate_only,MED,M4,M5,Final reconciliation,Log1p_MAE,0.0072705611529266636,0.0072705611529266636,0.0
+fresh,approximate_only,MED,M1,M5,Full framework vs conventional,Log1p_MAE,0.007747333775930283,0.0072705611529266636,6.154021974435581
+fresh,unmatched_signature,MED,M1,M2,Architecture features,Log1p_MAE,0.01036938599550168,0.013052110911773858,-25.8715889005961
+fresh,unmatched_signature,MED,M2,M2S,Generic scale package,Log1p_MAE,0.013052110911773858,0.009880480482569414,24.299750826844615
+fresh,unmatched_signature,MED,M2S,M4,Analytical hybrid package,Log1p_MAE,0.009880480482569414,0.010145840406143459,-2.6856985755113643
+fresh,unmatched_signature,MED,M3,M4,ML vs analytical reference,Log1p_MAE,0.007426380543487884,0.010145840406143459,-36.61891343610504
+fresh,unmatched_signature,MED,M4,M5,Final reconciliation,Log1p_MAE,0.010145840406143459,0.010145840406143459,0.0
+fresh,unmatched_signature,MED,M1,M5,Full framework vs conventional,Log1p_MAE,0.01036938599550168,0.010145840406143459,2.1558228178138643
+fresh,matched_signature,MED,M1,M2,Architecture features,Log1p_MAE,0.003155130706917204,0.0067290275250528366,-113.27254399636567
+fresh,matched_signature,MED,M2,M2S,Generic scale package,Log1p_MAE,0.0067290275250528366,0.002576889342327745,61.70487737293791
+fresh,matched_signature,MED,M2S,M4,Analytical hybrid package,Log1p_MAE,0.002576889342327745,0.0025951497080510615,-0.7086204837504488
+fresh,matched_signature,MED,M3,M4,ML vs analytical reference,Log1p_MAE,0.0014392933581317939,0.0025951497080510615,-80.30721071481716
+fresh,matched_signature,MED,M4,M5,Final reconciliation,Log1p_MAE,0.0025951497080510615,0.0025951497080510615,0.0
+fresh,matched_signature,MED,M1,M5,Full framework vs conventional,Log1p_MAE,0.003155130706917204,0.0025951497080510615,17.748266264800336
+fresh,all,NMED,M1,M2,Architecture features,MAE,7.32882120442302e-05,3.0682296908856822e-06,95.81347449295941
+fresh,all,NMED,M2,M2S,Generic scale package,MAE,3.0682296908856822e-06,1.628696674680629e-06,46.917381070956075
+fresh,all,NMED,M2S,M4,Analytical hybrid package,MAE,1.628696674680629e-06,2.6036029206366817e-07,84.01419391890623
+fresh,all,NMED,M3,M4,ML vs analytical reference,MAE,1.1646577002739103e-07,2.6036029206366817e-07,-123.55091285828898
+fresh,all,NMED,M4,M5,Final reconciliation,MAE,2.6036029206366817e-07,2.6036029206366817e-07,0.0
+fresh,all,NMED,M1,M5,Full framework vs conventional,MAE,7.32882120442302e-05,2.6036029206366817e-07,99.6447446529238
+fresh,approximate_only,NMED,M1,M2,Architecture features,MAE,8.68601031635321e-05,3.6364203743830304e-06,95.81347449295943
+fresh,approximate_only,NMED,M2,M2S,Generic scale package,MAE,3.6364203743830304e-06,1.9303071699918566e-06,46.917381070956075
+fresh,approximate_only,NMED,M2S,M4,Analytical hybrid package,MAE,1.9303071699918566e-06,3.085751609643475e-07,84.01419391890623
+fresh,approximate_only,NMED,M3,M4,ML vs analytical reference,MAE,1.3803350521764862e-07,3.085751609643475e-07,-123.55091285828902
+fresh,approximate_only,NMED,M4,M5,Final reconciliation,MAE,3.085751609643475e-07,3.085751609643475e-07,0.0
+fresh,approximate_only,NMED,M1,M5,Full framework vs conventional,MAE,8.68601031635321e-05,3.085751609643475e-07,99.6447446529238
+fresh,unmatched_signature,NMED,M1,M2,Architecture features,MAE,5.686413965387643e-05,5.57583643044495e-07,99.01944591716604
+fresh,unmatched_signature,NMED,M2,M2S,Generic scale package,MAE,5.57583643044495e-07,2.758765564401517e-07,50.522839060733205
+fresh,unmatched_signature,NMED,M2S,M4,Analytical hybrid package,MAE,2.758765564401517e-07,1.3499669445181593e-07,51.06626811868955
+fresh,unmatched_signature,NMED,M3,M4,ML vs analytical reference,MAE,7.25671826034326e-08,1.3499669445181593e-07,-86.02995129292819
+fresh,unmatched_signature,NMED,M4,M5,Final reconciliation,MAE,1.3499669445181593e-07,1.3499669445181593e-07,0.0
+fresh,unmatched_signature,NMED,M1,M5,Full framework vs conventional,MAE,5.686413965387643e-05,1.3499669445181593e-07,99.76259784237743
+fresh,matched_signature,NMED,M1,M2,Architecture features,MAE,8.778004062395414e-05,5.283505615451436e-06,93.98097155356108
+fresh,matched_signature,NMED,M2,M2S,Generic scale package,MAE,5.283505615451436e-06,2.822361484892815e-06,46.581650701024856
+fresh,matched_signature,NMED,M2S,M4,Analytical hybrid package,MAE,2.822361484892815e-06,3.709752311329496e-07,86.85585694395776
+fresh,matched_signature,NMED,M3,M4,ML vs analytical reference,MAE,1.551998177544131e-07,3.709752311329496e-07,-139.0307131158992
+fresh,matched_signature,NMED,M4,M5,Final reconciliation,MAE,3.709752311329496e-07,3.709752311329496e-07,0.0
+fresh,matched_signature,NMED,M1,M5,Full framework vs conventional,MAE,8.778004062395414e-05,3.709752311329496e-07,99.57738088465669
+fresh,all,Max_Observed_Error,M1,M2,Architecture features,Log1p_MAE,0.0035865114887767002,0.012460212736672013,-247.41873198130997
+fresh,all,Max_Observed_Error,M2,M2S,Generic scale package,Log1p_MAE,0.012460212736672013,0.0026083183691145845,79.06682314148644
+fresh,all,Max_Observed_Error,M2S,M4,Analytical hybrid package,Log1p_MAE,0.0026083183691145845,0.0025345511952957894,2.8281506848351468
+fresh,all,Max_Observed_Error,M3,M4,ML vs analytical reference,Log1p_MAE,0.0044104430335112355,0.0025345511952957894,42.53295698328097
+fresh,all,Max_Observed_Error,M4,M5,Final reconciliation,Log1p_MAE,0.0025345511952957894,0.002534881053432969,-0.013014459435339097
+fresh,all,Max_Observed_Error,M1,M5,Full framework vs conventional,Log1p_MAE,0.0035865114887767002,0.002534881053432969,29.32181978601231
+fresh,approximate_only,Max_Observed_Error,M1,M2,Architecture features,Log1p_MAE,0.0042506802829946075,0.014767659539759424,-247.41873198131
+fresh,approximate_only,Max_Observed_Error,M2,M2S,Generic scale package,Log1p_MAE,0.014767659539759424,0.003091340289320989,79.06682314148644
+fresh,approximate_only,Max_Observed_Error,M2S,M4,Analytical hybrid package,Log1p_MAE,0.003091340289320989,0.003003912527757973,2.828150684835147
+fresh,approximate_only,Max_Observed_Error,M3,M4,ML vs analytical reference,Log1p_MAE,0.005227191743420723,0.003003912527757973,42.53295698328097
+fresh,approximate_only,Max_Observed_Error,M4,M5,Final reconciliation,Log1p_MAE,0.003003912527757973,0.0030043034707353707,-0.013014459435329471
+fresh,approximate_only,Max_Observed_Error,M1,M5,Full framework vs conventional,Log1p_MAE,0.0042506802829946075,0.0030043034707353707,29.32181978601231
+fresh,unmatched_signature,Max_Observed_Error,M1,M2,Architecture features,Log1p_MAE,0.002854613508710457,0.011183189363718279,-291.75844048920555
+fresh,unmatched_signature,Max_Observed_Error,M2,M2S,Generic scale package,Log1p_MAE,0.011183189363718279,0.001514822473316535,86.45446818390569
+fresh,unmatched_signature,Max_Observed_Error,M2S,M4,Analytical hybrid package,Log1p_MAE,0.001514822473316535,0.001334010399132494,11.936189049808126
+fresh,unmatched_signature,Max_Observed_Error,M3,M4,ML vs analytical reference,Log1p_MAE,0.0035059686459717318,0.001334010399132494,61.95030435696457
+fresh,unmatched_signature,Max_Observed_Error,M4,M5,Final reconciliation,Log1p_MAE,0.001334010399132494,0.001322229392670593,0.8831270333096561
+fresh,unmatched_signature,Max_Observed_Error,M1,M5,Full framework vs conventional,Log1p_MAE,0.002854613508710457,0.001322229392670593,53.68096631519492
+fresh,matched_signature,Max_Observed_Error,M1,M2,Architecture features,Log1p_MAE,0.004232303824129267,0.013586998065748838,-221.030782059796
+fresh,matched_signature,Max_Observed_Error,M2,M2S,Generic scale package,Log1p_MAE,0.013586998065748838,0.0035731676889363927,73.70156622054792
+fresh,matched_signature,Max_Observed_Error,M2S,M4,Analytical hybrid package,Log1p_MAE,0.0035731676889363927,0.003593851897792815,-0.5788759626498
+fresh,matched_signature,Max_Observed_Error,M3,M4,ML vs analytical reference,Log1p_MAE,0.005208508669575503,0.003593851897792815,31.000366404579374
+fresh,matched_signature,Max_Observed_Error,M4,M5,Final reconciliation,Log1p_MAE,0.003593851897792815,0.0036048678129291835,-0.30652112133875503
+fresh,matched_signature,Max_Observed_Error,M1,M5,Full framework vs conventional,Log1p_MAE,0.004232303824129267,0.0036048678129291835,14.824928390606958

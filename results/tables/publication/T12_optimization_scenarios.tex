@@ -1,0 +1,10 @@
+\begin{tabular}{lrllrrrllrrrrrrlr}
+\toprule
+Scenario & Bit\_Width & Scope & Objective & Eligible & Feasible & Pareto & Status & Best\_Candidate\_pred & Predicted\_Power\_uW & Predicted\_Area\_um2 & Predicted\_Delay\_ns & Predicted\_NMED & Validated\_Recommendations & Actual\_Feasible & Best\_Candidate\_validation & Top\_Overall\_Validated \\
+\midrule
+32bit\_low\_power & 32 & all & power & 95 & 38 & 38 & PREDICTED\_FEASIBLE & TRUNC\_32bit\_k23 & 21.6 & 238.979 & 2.9661 & 0.000974562 & 0 & 0 & TRUNC\_32bit\_k23 & False \\
+34bit\_fresh\_low\_power & 34 & fresh & power & 48 & 18 & 18 & PREDICTED\_FEASIBLE & TRUNC\_34bit\_k24 & 24 & 261.167 & 3.3676 & 0.000485832 & 3 & 3 & TRUNC\_34bit\_k24 & True \\
+33bit\_exploration & 33 & fresh & balanced & 97 & 37 & 37 & PREDICTED\_FEASIBLE & TRUNC\_33bit\_k21 & 29.2 & 315.302 & 4.1516 & 0.000122018 & 3 & 3 & TRUNC\_33bit\_k21 & True \\
+64bit\_timing & 64 & all & delay & 190 & 18 & 18 & PREDICTED\_FEASIBLE & CLA\_64bit\_k0 & 207 & 2444.84 & 5.0175 & 0 & 0 & 0 & CLA\_64bit\_k0 & False \\
+\bottomrule
+\end{tabular}

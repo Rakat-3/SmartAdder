@@ -1,0 +1,46 @@
+{
+  "artifacts": {
+    "primary_holdout": {
+      "file": "primary_holdout_bundle.joblib",
+      "sha256": "d5a105a8a7308b0f47854e020316364bd5e5d1ba9b258f96e1de735b8bac40d6",
+      "selected": {
+        "Area_um2": "ExtraTrees_leaf1",
+        "Power_uW": "ExtraTrees_leaf1",
+        "Delay_ns": "ExtraTrees_leaf1",
+        "Error_Rate_pct": "ExtraTrees_leaf1",
+        "MED": "ExtraTrees_leaf1",
+        "Max_Observed_Error": "ExtraTrees_leaf1"
+      },
+      "supported_architectures": [
+        "AMA2",
+        "CLA",
+        "LOA",
+        "RCA",
+        "TRUNC"
+      ],
+      "timing_margin_ns": 0.031315000000018856
+    },
+    "unseen_width_supported": {
+      "file": "unseen_width_supported_bundle.joblib",
+      "sha256": "dbd6071b6ae0bb4c2877d305f12fa6310d6f0e371ecbd63d90a7f57b49c0fa0e",
+      "selected": {
+        "Area_um2": "ExtraTrees_leaf1",
+        "Power_uW": "ExtraTrees_leaf1",
+        "Delay_ns": "ExtraTrees_leaf1",
+        "Error_Rate_pct": "ExtraTrees_leaf1",
+        "MED": "ExtraTrees_leaf1",
+        "Max_Observed_Error": "ExtraTrees_leaf1"
+      },
+      "supported_architectures": [
+        "AMA2",
+        "CLA",
+        "LOA"
+      ],
+      "timing_margin_ns": 0.030565000000002396
+    }
+  },
+  "source_sha256": "7352a2f847de66006ec948f5d4555fe50a45f1286c86569b742658c0bb0767a2",
+  "inference_module_sha256": "ec01609a2d95a2f6d64ad885ddf26e625aa8fb9d4fcf28d4b8cbdc3e70206187",
+  "smoke": false,
+  "sklearn": "1.9.1"
+}

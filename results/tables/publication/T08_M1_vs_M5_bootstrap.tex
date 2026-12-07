@@ -1,0 +1,27 @@
+\begin{tabular}{llllllrrrrrrrrrrr}
+\toprule
+Evaluation & Target & From & To & Contrast & Loss & Groups & N & Mean\_Loss\_Difference & CI95\_low & CI95\_high & Replicates & Before & Mean\_Loss\_Difference\_relative\_to\_baseline\_pct & CI95\_low\_relative\_to\_baseline\_pct & CI95\_high\_relative\_to\_baseline\_pct & CI\_excludes\_zero\_positive \\
+\midrule
+primary\_holdout & Area\_um2 & M1 & M5 & Full framework vs conventional & MAE & 279 & 397 & 1.74375 & 0.481692 & 2.79718 & 2000 & 7.5987 & 22.948 & 6.33913 & 36.8113 & True \\
+primary\_holdout & Power\_uW & M1 & M5 & Full framework vs conventional & MAE & 279 & 397 & 0.214407 & 0.0880209 & 0.319827 & 2000 & 0.748723 & 28.6364 & 11.7561 & 42.7164 & True \\
+primary\_holdout & Delay\_ns & M1 & M5 & Full framework vs conventional & MAE & 279 & 397 & 0.0819548 & 0.0451373 & 0.122762 & 2000 & 0.204536 & 40.0687 & 22.0682 & 60.0199 & True \\
+primary\_holdout & Error\_Rate\_pct & M1 & M5 & Full framework vs conventional & MAE & 279 & 397 & 0.00436398 & 0.000755757 & 0.00903353 & 2000 & 0.00464903 & 93.8685 & 16.2562 & 194.31 & True \\
+primary\_holdout & MED & M1 & M5 & Full framework vs conventional & Log1p\_MAE & 279 & 397 & 0.00449047 & 0.00206371 & 0.00753032 & 2000 & 0.00475826 & 94.3721 & 43.371 & 158.258 & True \\
+primary\_holdout & NMED & M1 & M5 & Full framework vs conventional & MAE & 279 & 397 & 0.000879795 & 0.000531927 & 0.0013323 & 2000 & 0.000883366 & 99.5957 & 60.2159 & 150.821 & True \\
+primary\_holdout & Max\_Observed\_Error & M1 & M5 & Full framework vs conventional & Log1p\_MAE & 279 & 397 & 0.00463213 & 0.00217258 & 0.00879859 & 2000 & 0.00480297 & 96.443 & 45.2341 & 183.191 & True \\
+unseen\_width\_supported & Area\_um2 & M1 & M5 & Full framework vs conventional & MAE & 237 & 237 & 18.4217 & 16.4424 & 20.2983 & 2000 & 34.3179 & 53.6796 & 47.912 & 59.1477 & True \\
+unseen\_width\_supported & Power\_uW & M1 & M5 & Full framework vs conventional & MAE & 237 & 237 & 1.67128 & 1.45753 & 1.87512 & 2000 & 3.02655 & 55.2206 & 48.1582 & 61.9559 & True \\
+unseen\_width\_supported & Delay\_ns & M1 & M5 & Full framework vs conventional & MAE & 237 & 237 & 0.209567 & 0.167402 & 0.250247 & 2000 & 0.447273 & 46.8544 & 37.4271 & 55.9494 & True \\
+unseen\_width\_supported & Error\_Rate\_pct & M1 & M5 & Full framework vs conventional & MAE & 237 & 237 & 0.00459318 & 0.000404474 & 0.00945669 & 2000 & 0.00834775 & 55.023 & 4.84531 & 113.284 & True \\
+unseen\_width\_supported & MED & M1 & M5 & Full framework vs conventional & Log1p\_MAE & 237 & 237 & 0.0193502 & 0.00451726 & 0.03982 & 2000 & 0.0197482 & 97.9847 & 22.8743 & 201.639 & True \\
+unseen\_width\_supported & NMED & M1 & M5 & Full framework vs conventional & MAE & 237 & 237 & 0.0020243 & 0.0012905 & 0.00284297 & 2000 & 0.00203238 & 99.6024 & 63.4969 & 139.884 & True \\
+unseen\_width\_supported & Max\_Observed\_Error & M1 & M5 & Full framework vs conventional & Log1p\_MAE & 237 & 237 & 0.0198153 & 0.00466778 & 0.0405428 & 2000 & 0.0199811 & 99.17 & 23.361 & 202.905 & True \\
+fresh & Area\_um2 & M1 & M5 & Full framework vs conventional & MAE & 29 & 32 & 0.155097 & -1.99657 & 2.03544 & 2000 & 3.90251 & 3.97428 & -51.1613 & 52.1573 & False \\
+fresh & Power\_uW & M1 & M5 & Full framework vs conventional & MAE & 29 & 32 & -0.0211719 & -0.161954 & 0.112489 & 2000 & 0.36013 & -5.87895 & -44.9709 & 31.2358 & False \\
+fresh & Delay\_ns & M1 & M5 & Full framework vs conventional & MAE & 29 & 32 & -0.00422354 & -0.0638799 & 0.0482622 & 2000 & 0.0707586 & -5.96894 & -90.2786 & 68.2068 & False \\
+fresh & Error\_Rate\_pct & M1 & M5 & Full framework vs conventional & MAE & 29 & 32 & -5.98958e-05 & -0.000263889 & 6.56675e-05 & 2000 & 0.0980651 & -0.0610776 & -0.269096 & 0.0669631 & False \\
+fresh & MED & M1 & M5 & Full framework vs conventional & Log1p\_MAE & 29 & 32 & 0.000402277 & 1.551e-05 & 0.000895008 & 2000 & 0.00653681 & 6.15402 & 0.237272 & 13.6918 & True \\
+fresh & NMED & M1 & M5 & Full framework vs conventional & MAE & 29 & 32 & 7.30279e-05 & 2.47779e-05 & 0.000126686 & 2000 & 7.32882e-05 & 99.6447 & 33.8089 & 172.86 & True \\
+fresh & Max\_Observed\_Error & M1 & M5 & Full framework vs conventional & Log1p\_MAE & 29 & 32 & 0.00105163 & 0.000319151 & 0.00210492 & 2000 & 0.00358651 & 29.3218 & 8.89865 & 58.69 & True \\
+\bottomrule
+\end{tabular}

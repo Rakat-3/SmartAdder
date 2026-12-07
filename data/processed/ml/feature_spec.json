@@ -1,0 +1,46 @@
+{
+  "baseline_features": [
+    "Architecture",
+    "Bit_Width",
+    "Approx_Bits",
+    "Approx_Ratio"
+  ],
+  "expanded_features": [
+    "Architecture",
+    "Bit_Width",
+    "Approx_Bits",
+    "Approx_Ratio",
+    "Exact_Bits"
+  ],
+  "categorical_features": [
+    "Architecture"
+  ],
+  "numeric_features": [
+    "Bit_Width",
+    "Approx_Bits",
+    "Approx_Ratio",
+    "Exact_Bits"
+  ],
+  "primary_targets": [
+    "Area_um2",
+    "Power_uW",
+    "Delay_ns",
+    "Error_Rate_pct"
+  ],
+  "additional_targets": [
+    "MED",
+    "NMED",
+    "Max_Observed_Error"
+  ],
+  "target_transforms": "None applied; choose and fit within development folds only.",
+  "preprocessing": "Not fitted; use sklearn Pipeline/ColumnTransformer within CV.",
+  "grouping": "Exact recorded hardware signatures + RCA/TRUNC active upper-width proxy, transitive closure",
+  "id_column": "Design_ID",
+  "seed": 2026,
+  "source_sha256": "7352a2f847de66006ec948f5d4555fe50a45f1286c86569b742658c0bb0767a2",
+  "width_challenge_held_out": [
+    16,
+    40,
+    64
+  ]
+}

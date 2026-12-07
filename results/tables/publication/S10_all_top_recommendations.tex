@@ -1,0 +1,26 @@
+\begin{tabular}{lrllrrlrrrrrrrrrr}
+\toprule
+Scenario & Rank & Candidate\_ID & Architecture & Bit\_Width & Approx\_Bits & Coverage & Width\_Seen\_In\_Development & Area\_um2 & Power\_uW & Delay\_ns & Error\_Rate\_pct & MED & NMED & Max\_Observed\_Error & Delay\_With\_Margin\_ns & Pareto \\
+\midrule
+32bit\_low\_power & 1 & TRUNC\_32bit\_k23 & TRUNC & 32 & 23 & development & True & 238.979 & 21.6 & 2.9661 & 100 & 8.37142e+06 & 0.000974562 & 1.64807e+07 & 2.99742 & True \\
+32bit\_low\_power & 2 & TRUNC\_32bit\_k22 & TRUNC & 32 & 22 & development & True & 260.25 & 24 & 3.3676 & 100 & 4.21109e+06 & 0.000490236 & 8.24842e+06 & 3.39892 & True \\
+32bit\_low\_power & 3 & TRUNC\_32bit\_k21 & TRUNC & 32 & 21 & test & True & 287.317 & 26.7058 & 4.13748 & 100 & 2.09645e+06 & 0.000244058 & 4.15191e+06 & 4.16879 & True \\
+32bit\_low\_power & 4 & TRUNC\_32bit\_k20 & TRUNC & 32 & 20 & development & True & 315.302 & 29.2 & 4.1516 & 100 & 1.04607e+06 & 0.000121779 & 2.07951e+06 & 4.18292 & True \\
+32bit\_low\_power & 5 & LOA\_32bit\_k25 & LOA & 32 & 25 & development & True & 352.838 & 29.7 & 2.5825 & 99.84 & 6.28841e+06 & 0.000732067 & 1.67772e+07 & 2.61382 & True \\
+34bit\_fresh\_low\_power & 1 & TRUNC\_34bit\_k24 & TRUNC & 34 & 24 & fresh & True & 261.167 & 24 & 3.3676 & 100 & 1.66931e+07 & 0.000485832 & 3.32401e+07 & 3.39892 & True \\
+34bit\_fresh\_low\_power & 2 & TRUNC\_34bit\_k22 & TRUNC & 34 & 22 & fresh & True & 315.302 & 29.2 & 4.1516 & 100 & 4.21051e+06 & 0.000122542 & 8.24994e+06 & 4.18292 & True \\
+34bit\_fresh\_low\_power & 3 & LOA\_34bit\_k26 & LOA & 34 & 26 & fresh & True & 382.44 & 32.805 & 2.97123 & 99.84 & 1.26386e+07 & 0.000367833 & 3.35544e+07 & 3.00255 & True \\
+34bit\_fresh\_low\_power & 4 & TRUNC\_34bit\_k20 & TRUNC & 34 & 20 & fresh & True & 371.815 & 33.7933 & 4.99436 & 100 & 1.0461e+06 & 3.04455e-05 & 2.07946e+06 & 5.02568 & True \\
+34bit\_fresh\_low\_power & 5 & LOA\_34bit\_k24 & LOA & 34 & 24 & fresh & True & 432.613 & 37.64 & 3.75835 & 99.84 & 3.11971e+06 & 9.07955e-05 & 8.38861e+06 & 3.78967 & True \\
+33bit\_exploration & 1 & TRUNC\_33bit\_k21 & TRUNC & 33 & 21 & fresh & False & 315.302 & 29.2 & 4.1516 & 100 & 2.09626e+06 & 0.000122018 & 4.15276e+06 & 4.18292 & True \\
+33bit\_exploration & 2 & TRUNC\_33bit\_k22 & TRUNC & 33 & 22 & fresh & False & 288.235 & 26.7058 & 4.13748 & 100 & 4.21087e+06 & 0.000245105 & 8.24842e+06 & 4.16879 & True \\
+33bit\_exploration & 3 & TRUNC\_33bit\_k23 & TRUNC & 33 & 23 & fresh & False & 261.167 & 24 & 3.3676 & 100 & 8.37312e+06 & 0.00048738 & 1.64811e+07 & 3.39892 & True \\
+33bit\_exploration & 4 & TRUNC\_33bit\_k20 & TRUNC & 33 & 20 & fresh & False & 342.829 & 31.8 & 4.5436 & 100 & 1.04608e+06 & 6.089e-05 & 2.0793e+06 & 4.57492 & True \\
+33bit\_exploration & 5 & LOA\_33bit\_k24 & LOA & 33 & 24 & fresh & False & 401.938 & 34.3775 & 3.3665 & 99.84 & 3.11971e+06 & 0.000181591 & 8.38861e+06 & 3.39782 & True \\
+64bit\_timing & 1 & CLA\_64bit\_k0 & CLA & 64 & 0 & development & True & 2444.84 & 207 & 5.0175 & 0 & 0 & 0 & 0 & 5.04882 & True \\
+64bit\_timing & 2 & LOA\_64bit\_k47 & LOA & 64 & 47 & development & True & 765.734 & 65.8 & 6.5025 & 100 & 2.65172e+13 & 7.18751e-07 & 7.03687e+13 & 6.53382 & True \\
+64bit\_timing & 3 & LOA\_64bit\_k46 & LOA & 64 & 46 & development & True & 787.005 & 68 & 6.8945 & 100 & 1.32194e+13 & 3.58313e-07 & 3.51844e+13 & 6.92582 & True \\
+64bit\_timing & 4 & TRUNC\_64bit\_k45 & TRUNC & 64 & 45 & development & True & 507.987 & 47.3 & 6.8956 & 100 & 3.51977e+13 & 9.54036e-07 & 6.98311e+13 & 6.92691 & True \\
+64bit\_timing & 5 & LOA\_64bit\_k45 & LOA & 64 & 45 & development & True & 808.275 & 70.1 & 7.2865 & 100 & 6.58892e+12 & 1.78593e-07 & 1.75922e+13 & 7.31782 & True \\
+\bottomrule
+\end{tabular}

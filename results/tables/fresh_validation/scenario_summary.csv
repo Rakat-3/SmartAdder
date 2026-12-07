@@ -1,0 +1,5 @@
+Scenario,Validated_Recommendations,Actual_Feasible,Best_Candidate,Top_Overall_Validated
+32bit_low_power,0,0,TRUNC_32bit_k23,False
+34bit_fresh_low_power,3,3,TRUNC_34bit_k24,True
+33bit_exploration,3,3,TRUNC_33bit_k21,True
+64bit_timing,0,0,CLA_64bit_k0,False

@@ -1,0 +1,11 @@
+,Bit_Width,Approx_Bits,Approx_Ratio,Cell_Count,Area_um2,Power_uW,Delay_ns,Error_Rate_pct,MED,NMED
+Bit_Width,1.0,,,1.0,1.0,1.0,0.19642857142857142,,,
+Approx_Bits,,,,,,,,,,
+Approx_Ratio,,,,,,,,,,
+Cell_Count,1.0,,,1.0,1.0,1.0,0.19642857142857142,,,
+Area_um2,1.0,,,1.0,1.0,1.0,0.19642857142857142,,,
+Power_uW,1.0,,,1.0,1.0,1.0,0.19642857142857142,,,
+Delay_ns,0.19642857142857142,,,0.19642857142857142,0.19642857142857142,0.19642857142857142,1.0,,,
+Error_Rate_pct,,,,,,,,,,
+MED,,,,,,,,,,
+NMED,,,,,,,,,,

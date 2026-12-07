@@ -1,0 +1,35 @@
+{
+  "status": "EDA_COMPLETED",
+  "source": "C:\\SmartAdder_Project\\data\\processed\\smartadder_validated.csv",
+  "sha256": "7352a2f847de66006ec948f5d4555fe50a45f1286c86569b742658c0bb0767a2",
+  "rows": 2018,
+  "columns": 14,
+  "architecture_counts": {
+    "RCA": 29,
+    "CLA": 15,
+    "LOA": 658,
+    "TRUNC": 658,
+    "AMA2": 658
+  },
+  "timing_violations_10ns": 1056,
+  "shared_hardware_signature_groups": 62,
+  "rows_with_shared_signatures": 685,
+  "approximate_rows_ER_ge_99": 1360,
+  "approximate_rows_ER_eq_100": 652,
+  "observed_pareto_rows": 1355,
+  "figures_directory": "C:\\SmartAdder_Project\\results\\figures\\eda",
+  "tables_directory": "C:\\SmartAdder_Project\\results\\tables\\eda",
+  "design_time_features": [
+    "Architecture",
+    "Bit_Width",
+    "Approx_Bits",
+    "Approx_Ratio"
+  ],
+  "limitations": [
+    "Synthesis-level estimates, single operating corner and assumed input activity.",
+    "Sampled error metrics; maximum observed error is not proven worst-case.",
+    "Unequal design-grid density; no independent replicate inference.",
+    "Architecture naming and physical estimates require separate verification.",
+    "EDA uses the full dataset; model selection and preprocessing must be performed within training folds."
+  ]
+}

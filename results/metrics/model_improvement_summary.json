@@ -1,0 +1,337 @@
+{
+  "status": "MODEL_IMPROVEMENT_COMPLETED",
+  "source_sha256": "7352a2f847de66006ec948f5d4555fe50a45f1286c86569b742658c0bb0767a2",
+  "retrospective": true,
+  "primary_development_rows": 1621,
+  "primary_test_rows": 397,
+  "width_development_rows": 1094,
+  "width_supported_test_rows": 237,
+  "width_unsupported_test_rows": 120,
+  "width_unsupported_architectures": [
+    "RCA",
+    "TRUNC"
+  ],
+  "cv_folds": 5,
+  "group_overlap": 0,
+  "candidate_settings": [
+    "Dummy",
+    "Ridge_0.1",
+    "Ridge_10",
+    "ExtraTrees_leaf1",
+    "RF_leaf1",
+    "ExtraTrees_leaf2",
+    "RF_leaf2",
+    "ExtraTrees_leaf4",
+    "RF_leaf4",
+    "HistGB_15",
+    "HistGB_31"
+  ],
+  "optional_models_missing": {
+    "XGBoost": "No module named 'xgboost'",
+    "LightGBM": "No module named 'lightgbm'"
+  },
+  "candidate_failures": [],
+  "artifacts": {
+    "primary_holdout": {
+      "file": "primary_holdout_bundle.joblib",
+      "sha256": "d5a105a8a7308b0f47854e020316364bd5e5d1ba9b258f96e1de735b8bac40d6",
+      "selected": {
+        "Area_um2": "ExtraTrees_leaf1",
+        "Power_uW": "ExtraTrees_leaf1",
+        "Delay_ns": "ExtraTrees_leaf1",
+        "Error_Rate_pct": "ExtraTrees_leaf1",
+        "MED": "ExtraTrees_leaf1",
+        "Max_Observed_Error": "ExtraTrees_leaf1"
+      },
+      "supported_architectures": [
+        "AMA2",
+        "CLA",
+        "LOA",
+        "RCA",
+        "TRUNC"
+      ],
+      "timing_margin_ns": 0.031315000000018856
+    },
+    "unseen_width_supported": {
+      "file": "unseen_width_supported_bundle.joblib",
+      "sha256": "dbd6071b6ae0bb4c2877d305f12fa6310d6f0e371ecbd63d90a7f57b49c0fa0e",
+      "selected": {
+        "Area_um2": "ExtraTrees_leaf1",
+        "Power_uW": "ExtraTrees_leaf1",
+        "Delay_ns": "ExtraTrees_leaf1",
+        "Error_Rate_pct": "ExtraTrees_leaf1",
+        "MED": "ExtraTrees_leaf1",
+        "Max_Observed_Error": "ExtraTrees_leaf1"
+      },
+      "supported_architectures": [
+        "AMA2",
+        "CLA",
+        "LOA"
+      ],
+      "timing_margin_ns": 0.030565000000002396
+    }
+  },
+  "inference_module": "C:\\SmartAdder_Project\\scripts\\smartadder_improved_inference.py",
+  "inference_module_sha256": "ec01609a2d95a2f6d64ad885ddf26e625aa8fb9d4fcf28d4b8cbdc3e70206187",
+  "overall_metrics": [
+    {
+      "Evaluation": "primary_holdout",
+      "Target": "Area_um2",
+      "Model": "ExtraTrees_leaf1",
+      "N": 397,
+      "MAE": 5.854954156171302,
+      "RMSE": 13.21871027926879,
+      "R2": 0.998882321279722,
+      "Log1p_MAE": 0.009894513206511,
+      "Previous_MAE": 6.172968568701688,
+      "Previous_R2": 0.998648012457794,
+      "Previous_Log1p_MAE": 0.010855875331868
+    },
+    {
+      "Evaluation": "primary_holdout",
+      "Target": "Power_uW",
+      "Model": "ExtraTrees_leaf1",
+      "N": 397,
+      "MAE": 0.534315910999163,
+      "RMSE": 1.239415452919208,
+      "R2": 0.998878923584747,
+      "Log1p_MAE": 0.009018439749529,
+      "Previous_MAE": 0.594021363212304,
+      "Previous_R2": 0.998543303180612,
+      "Previous_Log1p_MAE": 0.00950768383523
+    },
+    {
+      "Evaluation": "primary_holdout",
+      "Target": "Delay_ns",
+      "Model": "ExtraTrees_leaf1",
+      "N": 397,
+      "MAE": 0.122581013853908,
+      "RMSE": 0.346604691705763,
+      "R2": 0.997570851227832,
+      "Log1p_MAE": 0.018502896519713,
+      "Previous_MAE": 0.101234186709791,
+      "Previous_R2": 0.997730760003054,
+      "Previous_Log1p_MAE": 0.015187214175988
+    },
+    {
+      "Evaluation": "primary_holdout",
+      "Target": "Error_Rate_pct",
+      "Model": "ExtraTrees_leaf1",
+      "N": 397,
+      "MAE": 0.000285054576057,
+      "RMSE": 0.002989790445396,
+      "R2": 0.999999980273366,
+      "Log1p_MAE": 3.015587788e-06,
+      "Previous_MAE": 0.003100943185009,
+      "Previous_R2": 0.999998826366444,
+      "Previous_Log1p_MAE": 4.2405450498e-05
+    },
+    {
+      "Evaluation": "primary_holdout",
+      "Target": "MED",
+      "Model": "ExtraTrees_leaf1",
+      "N": 397,
+      "MAE": 79234919514897.58,
+      "RMSE": 1375740474478251.5,
+      "R2": 0.999850957576422,
+      "Log1p_MAE": 0.000267791818719,
+      "Previous_MAE": 2935432990709877.5,
+      "Previous_R2": 0.757007791938241,
+      "Previous_Log1p_MAE": 0.024918903198
+    },
+    {
+      "Evaluation": "primary_holdout",
+      "Target": "NMED",
+      "Model": "Derived_from_MED",
+      "N": 397,
+      "MAE": 3.571600959e-06,
+      "RMSE": 4.0072567401e-05,
+      "R2": 0.999984226770567,
+      "Log1p_MAE": 3.400833396e-06,
+      "Previous_MAE": 7.5249931043e-05,
+      "Previous_R2": 0.998985836153918,
+      "Previous_Log1p_MAE": 7.3898763652e-05
+    },
+    {
+      "Evaluation": "primary_holdout",
+      "Target": "Max_Observed_Error",
+      "Model": "ExtraTrees_leaf1",
+      "N": 397,
+      "MAE": 18308401744915.68,
+      "RMSE": 314860298115914.9,
+      "R2": 0.99999956084067,
+      "Log1p_MAE": 0.000170839904331,
+      "Previous_MAE": 1.6190944986599e+16,
+      "Previous_R2": 0.627790416624728,
+      "Previous_Log1p_MAE": 0.0274184047909
+    },
+    {
+      "Evaluation": "unseen_width_supported",
+      "Target": "Area_um2",
+      "Model": "ExtraTrees_leaf1",
+      "N": 237,
+      "MAE": 15.896179240506479,
+      "RMSE": 26.808867912155183,
+      "R2": 0.99621826291605,
+      "Log1p_MAE": 0.015448938039436,
+      "Previous_MAE": 21.11972861982093,
+      "Previous_R2": 0.993003969371156,
+      "Previous_Log1p_MAE": 0.020408956724738
+    },
+    {
+      "Evaluation": "unseen_width_supported",
+      "Target": "Power_uW",
+      "Model": "ExtraTrees_leaf1",
+      "N": 237,
+      "MAE": 1.355271097046418,
+      "RMSE": 2.15299517273326,
+      "R2": 0.997259862474447,
+      "Log1p_MAE": 0.014997820183848,
+      "Previous_MAE": 1.754732439529891,
+      "Previous_R2": 0.994922244640261,
+      "Previous_Log1p_MAE": 0.018835418264851
+    },
+    {
+      "Evaluation": "unseen_width_supported",
+      "Target": "Delay_ns",
+      "Model": "ExtraTrees_leaf1",
+      "N": 237,
+      "MAE": 0.237706223628696,
+      "RMSE": 0.4351116980435,
+      "R2": 0.997090579270488,
+      "Log1p_MAE": 0.01245676776748,
+      "Previous_MAE": 0.273323510351158,
+      "Previous_R2": 0.997104670233603,
+      "Previous_Log1p_MAE": 0.014531777295205
+    },
+    {
+      "Evaluation": "unseen_width_supported",
+      "Target": "Error_Rate_pct",
+      "Model": "ExtraTrees_leaf1",
+      "N": 237,
+      "MAE": 0.003754571026794,
+      "RMSE": 0.016608421431522,
+      "R2": 0.999999256193704,
+      "Log1p_MAE": 5.5879550426e-05,
+      "Previous_MAE": 0.004572234947434,
+      "Previous_R2": 0.999999669183679,
+      "Previous_Log1p_MAE": 6.1666011978e-05
+    },
+    {
+      "Evaluation": "unseen_width_supported",
+      "Target": "MED",
+      "Model": "ExtraTrees_leaf1",
+      "N": 237,
+      "MAE": 288768792260297.6,
+      "RMSE": 2849120575632053.5,
+      "R2": 0.99980496910397,
+      "Log1p_MAE": 0.000397978158285,
+      "Previous_MAE": 2.57686131707948e+16,
+      "Previous_R2": 0.238702434162744,
+      "Previous_Log1p_MAE": 0.086606189425113
+    },
+    {
+      "Evaluation": "unseen_width_supported",
+      "Target": "NMED",
+      "Model": "Derived_from_MED",
+      "N": 237,
+      "MAE": 8.081098697e-06,
+      "RMSE": 7.7244953985e-05,
+      "R2": 0.999931395835078,
+      "Log1p_MAE": 7.708303249e-06,
+      "Previous_MAE": 2.0024971485e-05,
+      "Previous_R2": 0.999950131355629,
+      "Previous_Log1p_MAE": 1.9555694824e-05
+    },
+    {
+      "Evaluation": "unseen_width_supported",
+      "Target": "Max_Observed_Error",
+      "Model": "ExtraTrees_leaf1",
+      "N": 237,
+      "MAE": 199519619586306.12,
+      "RMSE": 2148151444999513.5,
+      "R2": 0.999992045945508,
+      "Log1p_MAE": 0.000165852753728,
+      "Previous_MAE": 6.75789488589946e+16,
+      "Previous_R2": 0.442422411168837,
+      "Previous_Log1p_MAE": 0.06081067507622
+    }
+  ],
+  "timing_metrics": [
+    {
+      "Evaluation": "primary_holdout",
+      "Policy": "raw",
+      "Margin_ns": 0.0,
+      "N": 397,
+      "Actual_feasible": 206,
+      "Predicted_feasible": 205,
+      "False_feasible": 0,
+      "False_infeasible": 1,
+      "False_feasible_fraction": 0.0
+    },
+    {
+      "Evaluation": "primary_holdout",
+      "Policy": "development_residual_margin",
+      "Margin_ns": 0.031315000000019,
+      "N": 397,
+      "Actual_feasible": 206,
+      "Predicted_feasible": 205,
+      "False_feasible": 0,
+      "False_infeasible": 1,
+      "False_feasible_fraction": 0.0
+    },
+    {
+      "Evaluation": "unseen_width_supported",
+      "Policy": "raw",
+      "Margin_ns": 0.0,
+      "N": 237,
+      "Actual_feasible": 83,
+      "Predicted_feasible": 83,
+      "False_feasible": 0,
+      "False_infeasible": 0,
+      "False_feasible_fraction": 0.0
+    },
+    {
+      "Evaluation": "unseen_width_supported",
+      "Policy": "development_residual_margin",
+      "Margin_ns": 0.030565000000002,
+      "N": 237,
+      "Actual_feasible": 83,
+      "Predicted_feasible": 83,
+      "False_feasible": 0,
+      "False_infeasible": 0,
+      "False_feasible_fraction": 0.0
+    }
+  ],
+  "error_consistency": [
+    {
+      "Evaluation": "primary_holdout",
+      "N": 397,
+      "Any_flag": 0,
+      "NMED_inconsistent": 0,
+      "MED_above_ER_times_max": 0,
+      "MED_below_error_fraction": 0,
+      "Max_above_theoretical_bound": 0,
+      "Zero_ER_with_positive_error": 0
+    },
+    {
+      "Evaluation": "unseen_width_supported",
+      "N": 237,
+      "Any_flag": 0,
+      "NMED_inconsistent": 0,
+      "MED_above_ER_times_max": 0,
+      "MED_below_error_fraction": 0,
+      "Max_above_theoretical_bound": 0,
+      "Zero_ER_with_positive_error": 0
+    }
+  ],
+  "limitations": [
+    "Previously examined test sets; all improvement scores are retrospective, not confirmatory. Fresh circuit evaluations required.",
+    "Same data and group proxies, not netlist equivalence proof; one synthesis corner and assumed activity.",
+    "Analytical error features assume independent uniform inputs and the implemented RTL equations; empirical labels are finite-sample estimates.",
+    "Theoretical maxima are bounds, not necessarily maximum observed errors. Large distances approximated by float64.",
+    "Selection uses pooled non-nested development OOF; timing margin is empirical and not a guarantee.",
+    "Unsupported width architectures are excluded and cannot be recommended by that bundle.",
+    "Reconstruction enforces necessary inequalities, not proof of numerical prediction accuracy."
+  ]
+}

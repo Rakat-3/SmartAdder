@@ -1,0 +1,56 @@
+Stage,Limitation
+eda,"Synthesis-level estimates, single operating corner and assumed input activity."
+eda,Sampled error metrics; maximum observed error is not proven worst-case.
+eda,Unequal design-grid density; no independent replicate inference.
+eda,Architecture naming and physical estimates require separate verification.
+eda,EDA uses the full dataset; model selection and preprocessing must be performed within training folds.
+features,Signature/proxy grouping is not a netlist-equivalence proof.
+features,Shared approximation levels and random inputs may induce further dependence.
+features,EDA previously viewed full dataset; test is not a prospectively blinded external dataset.
+features,Only one synthesis corner; no physical chip validation.
+features,No fitted preprocessing or model training performed.
+training,Development CV scores after model selection may be optimistic; no holdout or width-challenge evaluation yet.
+training,Fixed candidate hyperparameters; no exhaustive tuning.
+training,Exact-zero rule applied to all models for known exact designs.
+training,Independent error-target predictions may be inconsistent; validate in Notebook 05.
+training,Group proxy is not a netlist equivalence proof; one synthesis corner; no physical validation.
+training,Float64 approximation of large integer error distances.
+evaluation,Primary holdout and width challenge overlap; neither is an independent external dataset.
+evaluation,Full dataset previously viewed during EDA; group proxies are not netlist equivalence proofs.
+evaluation,"Width selection uses width development only, fixed Notebook 04 candidate parameters; no test tuning."
+evaluation,"One SKY130 operating corner, assumed activity, synthesis-level estimates only."
+evaluation,"Sampled ER, MED, NMED and maximum error; exact-zero rule applied; float64 approximates large error distances."
+evaluation,Independent target predictions may violate error-metric relationships; diagnostic flags are not corrected or used to select models.
+evaluation,Optional models omitted if not included in Notebook 04.
+evaluation,"Full width stress-test scores include unsupported architecture families, if present; only the seen_architecture subgroup measures width generalization within represented families. Unsupported predictions are exploratory."
+improvement,"Previously examined test sets; all improvement scores are retrospective, not confirmatory. Fresh circuit evaluations required."
+improvement,"Same data and group proxies, not netlist equivalence proof; one synthesis corner and assumed activity."
+improvement,Analytical error features assume independent uniform inputs and the implemented RTL equations; empirical labels are finite-sample estimates.
+improvement,"Theoretical maxima are bounds, not necessarily maximum observed errors. Large distances approximated by float64."
+improvement,Selection uses pooled non-nested development OOF; timing margin is empirical and not a guarantee.
+improvement,Unsupported width architectures are excluded and cannot be recommended by that bundle.
+improvement,"Reconstruction enforces necessary inequalities, not proof of numerical prediction accuracy."
+optimization,"All recommendations provisional until fresh synthesis, timing, power and simulation checks pass."
+optimization,"Predictions only; one SKY130 corner, assumed switching activity, unsigned Cin=0."
+optimization,Empirical timing margin is not a guarantee; no calibrated uncertainty for other constraints.
+optimization,Unseen widths and configurations can generalize poorly; same hardware can occur for different parameter keys.
+optimization,"PDP is a power-delay product proxy, not measured energy per operation."
+optimization,Maximum observed error is not proven worst-case error.
+optimization,"Holdout benchmark retrospective and restricted to available holdout candidates, not an external test."
+optimization,"Example constraints and weights are illustrative, not supplied by an application designer."
+fresh,Synthesis/STA estimates and finite-sample error measurements only; no physical silicon.
+fresh,"Original prediction exports are reused; hashes recorded now, not a timestamped pre-measurement record."
+fresh,Fresh configuration keys may share hardware with training designs; signature matches are only a proxy.
+fresh,Selected recommendations and coverage panel are nonrandom; no global optimality or independent external dataset claim.
+fresh,Formal verification logs and seed provenance not verified from CSV; retain original logs.
+fresh,Historical exact baselines are same-width but not new measurements; missing exact baselines are not imputed.
+fresh,"One SKY130 corner, assumed activity; no guarantees for other conditions."
+fresh,Error rate and NMED are distinct: low NMED does not imply few incorrect sums.
+ablation,"All cohorts previously examined; retrospective ablation, no new independent test."
+ablation,"Same data, one SKY130 corner, assumed activity, synthesis-level estimates."
+ablation,Fresh selected panel of 32; 17 matched recorded signatures in original dataset; signature proxy not proof of netlist identity.
+ablation,"M3 analytical maximum is a theoretical bound, not expected sampled maximum; no hardware predictions."
+ablation,"M2S to M4 is a joint change (analytical features, bound normalization and clipping, NMED derivation). M4 to M5 isolates final consistency reconstruction only."
+ablation,"The chosen Extra Trees settings were selected in 05B; comparison holds these settings fixed, not independent hyperparameter optimization of each variant."
+ablation,"Bootstrap intervals are descriptive, unadjusted, conditional on models and selected test panels; no confirmatory significance claim."
+ablation,No global optimality or physical-chip claims.

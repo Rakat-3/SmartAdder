@@ -1,0 +1,408 @@
+{
+  "status": "FINAL_RESULTS_AND_PUBLICATION_FIGURES_COMPLETED",
+  "source_sha256": "7352a2f847de66006ec948f5d4555fe50a45f1286c86569b742658c0bb0767a2",
+  "source_reports": {
+    "eda": {
+      "path": "C:\\SmartAdder_Project\\results\\metrics\\eda_summary.json",
+      "sha256": "224191c8fedcdbdb1a3edbd32a628400845722f4eb86ce399c6f98ca85e50f30"
+    },
+    "features": {
+      "path": "C:\\SmartAdder_Project\\results\\metrics\\feature_engineering_summary.json",
+      "sha256": "b16fc7e41c68e35edfe38214dca7a8ddf6db8791e74ff204993aa7dceb4f2610"
+    },
+    "training": {
+      "path": "C:\\SmartAdder_Project\\results\\metrics\\model_training_summary.json",
+      "sha256": "86f6371f44e6e14a7a392c999b8cb849788afaa63c26f7d740934a145f06e8c3"
+    },
+    "evaluation": {
+      "path": "C:\\SmartAdder_Project\\results\\metrics\\model_evaluation_summary.json",
+      "sha256": "1d2cc692281582b1410caf7f955c0e5881a1be882dc871e6e9c979e4c0fd7b83"
+    },
+    "improvement": {
+      "path": "C:\\SmartAdder_Project\\results\\metrics\\model_improvement_summary.json",
+      "sha256": "b7b85d8af1a0973533518c540258864fdc3a0ee104ad6525b13dbf9027086cd5"
+    },
+    "optimization": {
+      "path": "C:\\SmartAdder_Project\\results\\metrics\\design_optimization_summary.json",
+      "sha256": "cb8172d85fa80fef6e5e936decc655a21b7f3ce83a37be26d6a37028f1f21cb1"
+    },
+    "fresh": {
+      "path": "C:\\SmartAdder_Project\\results\\metrics\\fresh_hardware_validation_summary.json",
+      "sha256": "8dfdd7e53107a225c35c6a1ed89c60604ff0e2643dce1ecafffccec8d2a25a09"
+    },
+    "ablation": {
+      "path": "C:\\SmartAdder_Project\\results\\metrics\\ablation_study_summary.json",
+      "sha256": "9dedb2899964f535c6e1ae3c6ce229c3935edd4b8fe45d42c92c828e0ea04126"
+    }
+  },
+  "verified_supporting_files": [
+    {
+      "path": "C:\\SmartAdder_Project\\data\\processed\\smartadder_validated.csv",
+      "sha256": "7352a2f847de66006ec948f5d4555fe50a45f1286c86569b742658c0bb0767a2"
+    },
+    {
+      "path": "C:\\SmartAdder_Data\\fresh_validation_results.csv",
+      "sha256": "5deb1a8e9cc296df6f006e2ac1fb8001a26b50318e1caae40c117017b5ad910b"
+    },
+    {
+      "path": "C:\\SmartAdder_Project\\scripts\\smartadder_improved_inference.py",
+      "sha256": "ec01609a2d95a2f6d64ad885ddf26e625aa8fb9d4fcf28d4b8cbdc3e70206187"
+    },
+    {
+      "path": "C:\\SmartAdder_Project\\models\\model_improvement\\primary_holdout_bundle.joblib",
+      "sha256": "d5a105a8a7308b0f47854e020316364bd5e5d1ba9b258f96e1de735b8bac40d6"
+    },
+    {
+      "path": "C:\\SmartAdder_Project\\models\\model_improvement\\unseen_width_supported_bundle.joblib",
+      "sha256": "dbd6071b6ae0bb4c2877d305f12fa6310d6f0e371ecbd63d90a7f57b49c0fa0e"
+    },
+    {
+      "path": "C:\\SmartAdder_Project\\data\\processed\\ml\\X_train.csv",
+      "sha256": "e2e978f63a58df27272b2cca77ab6189168d8bb248fd6228c62c924e87a42bb7"
+    },
+    {
+      "path": "C:\\SmartAdder_Project\\data\\processed\\ml\\y_train.csv",
+      "sha256": "b16ae3723f5a58ad9857c36002e84bb80c6fac5f3a2807577a52071a64118c3e"
+    },
+    {
+      "path": "C:\\SmartAdder_Project\\data\\processed\\ml\\cv_folds.csv",
+      "sha256": "cff45425e03358fba7647c2dcdd5e8c0f4447a94e69574123a4e7462b71b312c"
+    },
+    {
+      "path": "C:\\SmartAdder_Project\\data\\processed\\ml\\split_manifest.csv",
+      "sha256": "8ad117fa3dcbfa7a88b6717a0a5d888073e5115c8ff511097eed857a48ae48e2"
+    },
+    {
+      "path": "C:\\SmartAdder_Project\\data\\processed\\ml\\feature_spec.json",
+      "sha256": "c43bab40585a813a30833574a6a48ce8a1fcc6f07fe1b9ca51ea88097d2b11ed"
+    },
+    {
+      "path": "C:\\SmartAdder_Project\\results\\tables\\design_optimization\\fresh_validation_requests.csv",
+      "sha256": "6c61571bbdd07904172ea12b69dc082e34e62d4789045fef6bccca6e64a4367e"
+    },
+    {
+      "path": "C:\\SmartAdder_Project\\results\\predictions\\design_optimization\\fresh_validation_predictions.csv",
+      "sha256": "74c5ffe207aa84864b97d0f349c159517efcb3039305fa7d5433a7996ea1837f"
+    },
+    {
+      "path": "C:\\SmartAdder_Project\\results\\tables\\design_optimization\\fresh_scenario_recommendations.csv",
+      "sha256": "3d07fae9a140d070dcfa7ac3273d100a65767c9a4101dc5b211691dc2a0cfda2"
+    },
+    {
+      "path": "C:\\SmartAdder_Project\\results\\predictions\\ablation_study\\ablation_predictions.csv",
+      "sha256": "80b0ab9ead5200e5423275c38d1f06ebea4c37dd12746431ed074b919659a3aa",
+      "note": "Metrics cross-checked against reports; hash recorded now"
+    }
+  ],
+  "unavailable_supporting_files": [],
+  "reporting_environment": {
+    "python": "3.14.7",
+    "numpy": "2.5.3",
+    "pandas": "3.0.6",
+    "matplotlib": "3.11.2"
+  },
+  "sample_counts": {
+    "primary_holdout": 397,
+    "unseen_width_supported": 237,
+    "fresh": 32
+  },
+  "fresh_unmatched_signatures": 15,
+  "fresh_checked_recommendations": 6,
+  "fresh_feasible_recommendations": 6,
+  "bootstrap_replicates": 2000,
+  "optional_parity_figures_generated": true,
+  "generated_tables": 26,
+  "generated_figures": 11,
+  "output_files": [
+    {
+      "path": "results\\tables\\publication\\T01_architecture_counts.csv",
+      "sha256": "ae6bb735014dc7e4e2bd1872a7a65dbe74f5a517f43aac2e4622b9c20c14ba84"
+    },
+    {
+      "path": "results\\tables\\publication\\T01_architecture_counts.tex",
+      "sha256": "3db006f12d734c059ac007e91de548d973efedd22f32ec169d5014f04b75d80a"
+    },
+    {
+      "path": "results\\tables\\publication\\T02_evaluation_protocol.csv",
+      "sha256": "624da73c40c115a5085ec2e5adfe718faa80f2b7d61b0e8756a584cdea597cc5"
+    },
+    {
+      "path": "results\\tables\\publication\\T02_evaluation_protocol.tex",
+      "sha256": "ca7d5857578bea111492f412b07f455637120bb7d40adcd4b2ff7d84356544fb"
+    },
+    {
+      "path": "results\\tables\\publication\\S01_original_cv_selected_models.csv",
+      "sha256": "85083badc714618f314851d8ca464f899b54d64616e58b1421b97610ab579816"
+    },
+    {
+      "path": "results\\tables\\publication\\S01_original_cv_selected_models.tex",
+      "sha256": "b94b89986c9d829e0b93a830962a187913041de69c2fb21755d9b29ddb3297d3"
+    },
+    {
+      "path": "results\\figures\\publication\\F01_dataset_coverage.png",
+      "sha256": "5cd8bd32c90097b5d8a194d81a28172228417dde286f0176771d5ecb14e5d2b8"
+    },
+    {
+      "path": "results\\figures\\publication\\F01_dataset_coverage.pdf",
+      "sha256": "0e5364a838a51c1b571203c13fddf37b1ce6e65a198f1b3d754e40ebb5301765"
+    },
+    {
+      "path": "results\\tables\\publication\\T03_final_prediction_metrics.csv",
+      "sha256": "8317cfeec179346cc26b1d375988b887d43a2ce35568fd6670897a2be036b3f2"
+    },
+    {
+      "path": "results\\tables\\publication\\T03_final_prediction_metrics.tex",
+      "sha256": "449708cd7e94104777ad2376079e5d6751384c72f1b96828d02f5f6551965110"
+    },
+    {
+      "path": "results\\tables\\publication\\T04_previous_vs_improved.csv",
+      "sha256": "e5970dc09a91515e8d9aba93ae228217aa9a6bbc387b0252ec0ca48aa3f45731"
+    },
+    {
+      "path": "results\\tables\\publication\\T04_previous_vs_improved.tex",
+      "sha256": "0a8e9ced3241f26284846716bb291415e8dcc10bee22ffefa6c34b9823fdd116"
+    },
+    {
+      "path": "results\\tables\\publication\\S02_previous_full_width_stress_test.csv",
+      "sha256": "55f6a2213d3b0b3d01a425aff91701ee7f14649ed2f576031159d342b4c19aba"
+    },
+    {
+      "path": "results\\tables\\publication\\S02_previous_full_width_stress_test.tex",
+      "sha256": "65da61203e6bbe9322d2f01a176ccb15a896a01e8fc68067c6b06a92ad861e6c"
+    },
+    {
+      "path": "results\\tables\\publication\\S03_previous_width_architecture_support.csv",
+      "sha256": "605b510a50fa8e068a0ce987bea909cf71e37ea5f00fd3352993f061dac7c016"
+    },
+    {
+      "path": "results\\tables\\publication\\S03_previous_width_architecture_support.tex",
+      "sha256": "0d56f3b350ea10b4146f06592345e5400c4a1d3c074e5ae41faeb5429bfe45d1"
+    },
+    {
+      "path": "results\\tables\\publication\\S04_fresh_all_subgroups.csv",
+      "sha256": "ccb5b1fc249e2e442c8fbdfe103cb81bf85d2ca8aafcc207a68c2bad93589ba1"
+    },
+    {
+      "path": "results\\tables\\publication\\S04_fresh_all_subgroups.tex",
+      "sha256": "7a8d1627cbfcadc33aea41790fc1845062b891a0336bc53a5c12a2e71754da59"
+    },
+    {
+      "path": "results\\figures\\publication\\F02_final_prediction_r2_loss.png",
+      "sha256": "a38a3707da4cc9bab781f1013ba9a785e70aedf16d10c48ed908721df206e090"
+    },
+    {
+      "path": "results\\figures\\publication\\F02_final_prediction_r2_loss.pdf",
+      "sha256": "a33a4231848fe5804360686391298bd60391fdbb5823d5251bc3939e06ce4f4c"
+    },
+    {
+      "path": "results\\figures\\publication\\F03_supported_width_improvement.png",
+      "sha256": "6b423a4446b4cf915086732e1c96780d4bfc338208311aeeb6e092fa45ba14ae"
+    },
+    {
+      "path": "results\\figures\\publication\\F03_supported_width_improvement.pdf",
+      "sha256": "61b97098ed14bbec51c87dc730664608dd6e580c1f9c8e10d7996a5ec9edac3d"
+    },
+    {
+      "path": "results\\tables\\publication\\T05_ablation_all_metrics.csv",
+      "sha256": "861dbc3025eefab558c94959751a8374a3442fb9098819c9427e66a6610e4c49"
+    },
+    {
+      "path": "results\\tables\\publication\\T05_ablation_all_metrics.tex",
+      "sha256": "43a875cad5e43b29b9e707e9584ec4ebf24e8bd89bf534271783ed2cd99cdbca"
+    },
+    {
+      "path": "results\\tables\\publication\\S05_ablation_all_subgroups.csv",
+      "sha256": "504ffc0688bffd40e4fede9315663ea0a634804a4f650d12cdf3b964683245dc"
+    },
+    {
+      "path": "results\\tables\\publication\\S06_all_component_comparisons.csv",
+      "sha256": "6358afc3c4925b1c500fa03ff509ca7fda9f1fa3f82e8e5b6581a8c9d3466ba5"
+    },
+    {
+      "path": "results\\tables\\publication\\S07_all_bootstrap_intervals.csv",
+      "sha256": "ec6ca398295bf195e350ebbc27464bbbe6027182bf720cbc00611ceed44141aa"
+    },
+    {
+      "path": "results\\tables\\publication\\T06_ablation_raw_MAE.csv",
+      "sha256": "dd8f64a2c167254e8f94a6bd5f5e1ae7be099d44c67725ff6db713245f8bf778"
+    },
+    {
+      "path": "results\\tables\\publication\\T06_ablation_raw_MAE.tex",
+      "sha256": "91dacc43504ba1218cc8211657eb9660bb05e80f2c80490ac9ddeac620eac0e0"
+    },
+    {
+      "path": "results\\tables\\publication\\T07_M1_vs_M5_loss_reduction.csv",
+      "sha256": "d33e9569499a524851d8a3065c1d96c5f03892d7d938ef4fb406d2b95deee2c1"
+    },
+    {
+      "path": "results\\tables\\publication\\T07_M1_vs_M5_loss_reduction.tex",
+      "sha256": "1b166ad8c174b965fd99c6e7220f3a9eccba1abef8b79f49dd22b2bfb2d49934"
+    },
+    {
+      "path": "results\\tables\\publication\\T08_M1_vs_M5_bootstrap.csv",
+      "sha256": "a61d3d200195b4149c0e662d2fbca1e6ebb8cf2c8214e29fb53e49f232ee3d13"
+    },
+    {
+      "path": "results\\tables\\publication\\T08_M1_vs_M5_bootstrap.tex",
+      "sha256": "4bd4bc04beade5df2ef5488a555980230b7875d61368016f5ed90ae5db720865"
+    },
+    {
+      "path": "results\\figures\\publication\\F04_ablation_loss_reduction.png",
+      "sha256": "5d32f207c63962bcc4ee2ad2be9fa2410218d84efa3e96bcdbccc545a3d9af42"
+    },
+    {
+      "path": "results\\figures\\publication\\F04_ablation_loss_reduction.pdf",
+      "sha256": "573460b2453dfe3a8456b17959371d39bf9b0e6ef08f861402e5329c3e8e8585"
+    },
+    {
+      "path": "results\\figures\\publication\\F05_ablation_bootstrap_intervals.png",
+      "sha256": "bc3e55636cd6c84e4471bb2ed89a954a9fd1ab35abba9ad51d367c06b75261f7"
+    },
+    {
+      "path": "results\\figures\\publication\\F05_ablation_bootstrap_intervals.pdf",
+      "sha256": "353ece50c4657c4ed90f76126f49f9f0c9348cc89e81dbd260f6b20204b3f2b1"
+    },
+    {
+      "path": "results\\tables\\publication\\T09_error_consistency.csv",
+      "sha256": "4337899957185d11658631b474282d5cf779fdec30f0bcc256e16d170c48fdfa"
+    },
+    {
+      "path": "results\\tables\\publication\\T09_error_consistency.tex",
+      "sha256": "e38e14c18573e36aca4ad5a1aef36df1dc4351b33c0685e8eb545b184e4dc784"
+    },
+    {
+      "path": "results\\tables\\publication\\T10_timing_ablation.csv",
+      "sha256": "b635ef02448631d3849b476821e1d256bc078e54f76c340051c524dfa7c3ce8a"
+    },
+    {
+      "path": "results\\tables\\publication\\T10_timing_ablation.tex",
+      "sha256": "23fef1c1dac905791a104329320b81ac30318bb153c4aa045cbbb00e8a24f108"
+    },
+    {
+      "path": "results\\figures\\publication\\F06_error_consistency.png",
+      "sha256": "854535a8d3e7a77f866db4c6741a868aa41966d34f57f9a09f7b4c4d1ac59566"
+    },
+    {
+      "path": "results\\figures\\publication\\F06_error_consistency.pdf",
+      "sha256": "8732046176396c9ca2822ebf12fef0ac6452b52d25c15f23e8411b41854e4513"
+    },
+    {
+      "path": "results\\tables\\publication\\S08_improved_timing.csv",
+      "sha256": "bd52a62fd81bd94c29a442188b2120a9712e0d60439b9405817b555b07ff78c3"
+    },
+    {
+      "path": "results\\tables\\publication\\S08_improved_timing.tex",
+      "sha256": "68850d3e94fe6bbbf74a7bc8f0b4f7dda111077cae35772658c54abc42fad8b3"
+    },
+    {
+      "path": "results\\tables\\publication\\S09_fresh_timing.csv",
+      "sha256": "30f0c1bc71e75ea0825e1ba0c1755500b4d05f199da49a5e0159f8899a953d8e"
+    },
+    {
+      "path": "results\\tables\\publication\\S09_fresh_timing.tex",
+      "sha256": "1f790cd19fbdaabb0de46a42791ee0416dc938ef208677ed0f8b5b8467dc5e05"
+    },
+    {
+      "path": "results\\tables\\publication\\T11_analytical_vs_hybrid.csv",
+      "sha256": "5d1a421c945f0eb202be87a1c6f682dc0dc5ffdf0a8ac975cfcfc8fe4523a305"
+    },
+    {
+      "path": "results\\tables\\publication\\T11_analytical_vs_hybrid.tex",
+      "sha256": "5ee92c6b56525a5e027cecec5ff249f27aec3e3cb61b5247212bf8ff78a61c9b"
+    },
+    {
+      "path": "results\\tables\\publication\\T12_optimization_scenarios.csv",
+      "sha256": "c44762183eb905180391ee1a5b4460edfcd9be6bf3272ac9983629930e0a7da3"
+    },
+    {
+      "path": "results\\tables\\publication\\T12_optimization_scenarios.tex",
+      "sha256": "d2e38dbbf5dcf02621b1f065c350e43e63cbf4bb95198fbde4bc8b9687f8b194"
+    },
+    {
+      "path": "results\\tables\\publication\\S10_all_top_recommendations.csv",
+      "sha256": "37a1a5f989b6486f02e2f0e104b1050f72451dd955566b9041554e6d18721fc4"
+    },
+    {
+      "path": "results\\tables\\publication\\S10_all_top_recommendations.tex",
+      "sha256": "640b797a771c4c31d599b9e65e78384af35e54a702fca975cac94a3bdcd62bac"
+    },
+    {
+      "path": "results\\tables\\publication\\T13_fresh_scenario_checks.csv",
+      "sha256": "9c0410814bcf0dcc6089d258e81b11acaa4a7d1faa157a6d271be26083287aef"
+    },
+    {
+      "path": "results\\tables\\publication\\T13_fresh_scenario_checks.tex",
+      "sha256": "b03a05084e63322a58c3b0e1686948f66fbb4547aa778ccfe2d419e7058dece4"
+    },
+    {
+      "path": "results\\tables\\publication\\T14_same_width_RCA_comparison.csv",
+      "sha256": "0484020d692ed2ca0dec9f140b4de7bdacc1cef670dd96a69d4b9925bbe96967"
+    },
+    {
+      "path": "results\\tables\\publication\\T14_same_width_RCA_comparison.tex",
+      "sha256": "9f0efbcf07c261b6501aa547f501cace6bd58850d0b9b0aa6213e9ebdb5144f7"
+    },
+    {
+      "path": "results\\tables\\publication\\S11_retrospective_optimization_benchmark.csv",
+      "sha256": "4e125d3695a51cfc31306c051c745ea63ea885d08718b150a07a6cf1a66d7525"
+    },
+    {
+      "path": "results\\tables\\publication\\S11_retrospective_optimization_benchmark.tex",
+      "sha256": "0919caaaa66b1a1344a59c6ac4c40a8ad7387f4519dfa902e1adb3ca5a1b2962"
+    },
+    {
+      "path": "results\\figures\\publication\\F07_recommended_power_validation.png",
+      "sha256": "135a1e087bc6e23eac49970831f698628688d42700956829eb2e8ca3c4601517"
+    },
+    {
+      "path": "results\\figures\\publication\\F07_recommended_power_validation.pdf",
+      "sha256": "0a5001f2dd6a45b336d6639780fd55a5bec6bdafaa186ba6a1c71ef9a38a7371"
+    },
+    {
+      "path": "results\\figures\\publication\\F08_case_study_RCA_reductions.png",
+      "sha256": "18ac4f1359d98daa4483fce0c993de79a21b25ad8922844fcfc36da1cb8f4b7e"
+    },
+    {
+      "path": "results\\figures\\publication\\F08_case_study_RCA_reductions.pdf",
+      "sha256": "5c85cdea3b163474d7bab01fb13b595a9f86babacbe86efd0fc772be0008a178"
+    },
+    {
+      "path": "results\\figures\\publication\\F09_parity_primary_holdout.png",
+      "sha256": "2f8696e771851df89676fd6d291d44659a0fa11d1d9d7d1a9c9d0276618e7ba2"
+    },
+    {
+      "path": "results\\figures\\publication\\F09_parity_primary_holdout.pdf",
+      "sha256": "bf961a4be3d158c67a2108d088d88aec5ec8657037b95244349d9195018e151c"
+    },
+    {
+      "path": "results\\figures\\publication\\F09_parity_unseen_width_supported.png",
+      "sha256": "1569f72135d738c8ccf521da1b93840f122bb3fb8b09ca6f6be7edfdf930f26d"
+    },
+    {
+      "path": "results\\figures\\publication\\F09_parity_unseen_width_supported.pdf",
+      "sha256": "1cb2dece35dcfc01f9d81f527efe44e0babc29998164b033fdb6c624c7f0198f"
+    },
+    {
+      "path": "results\\figures\\publication\\F09_parity_fresh.png",
+      "sha256": "b4d8f04cb90097d1d407de7ec0bee1821fa702e675170b7e005c5a93a2f580c1"
+    },
+    {
+      "path": "results\\figures\\publication\\F09_parity_fresh.pdf",
+      "sha256": "d81e0b3980cf5a51c73d0947697a28aabd61868fe9d25b30305e52ad6fb78454"
+    },
+    {
+      "path": "results\\tables\\publication\\S12_all_source_limitations.csv",
+      "sha256": "4be1c4852750a4753c5bd7950c24c107cb21e65e1b5f63fe7322eeae9fd883d0"
+    },
+    {
+      "path": "paper\\publication_results\\manuscript_evidence_notes.md",
+      "sha256": "851c8fda54bd1a2a791415bd053a41b2931746a6189e4d49577b3dcfc58a4e3f"
+    }
+  ],
+  "limitations": [
+    "Reporting only; no retraining or new evidence.",
+    "Source reports and available supporting files checked; absent files listed.",
+    "Retrospective and selected cohorts; no confirmatory inference or physical-chip claims.",
+    "Literature novelty, independent validation and journal formatting remain to be addressed."
+  ]
+}

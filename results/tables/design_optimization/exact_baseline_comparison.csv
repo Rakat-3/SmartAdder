@@ -1,0 +1,7 @@
+Architecture,Bit_Width,Approx_Bits,Primary_Split,Coverage,Is_Fresh,Width_Seen_In_Development,Approx_Ratio,Exact_Bits,Candidate_ID,Area_um2,Power_uW,Delay_ns,Error_Rate_pct,MED,NMED,Max_Observed_Error,Delay_With_Margin_ns,PDP_proxy_fJ,Meets_Constraints,Scenario
+RCA,32,0,development,development,False,True,0.0,32,RCA_32bit_k0,865.8304000000019,80.89999999999982,11.991600000000002,0.0,0.0,0.0,0.0,12.02291500000002,970.120439999998,False,32bit_low_power
+CLA,32,0,development,development,False,True,0.0,32,CLA_32bit_k0,957.1680000000017,86.20000000000005,7.619100000000002,0.0,0.0,0.0,0.0,7.650415000000021,656.7664200000005,True,32bit_low_power
+RCA,34,0,development,development,False,True,0.0,34,RCA_34bit_k0,920.8831999999977,86.1000000000002,12.775599999999997,0.0,0.0,0.0,0.0,12.806915000000016,1099.9791600000021,False,34bit_fresh_low_power
+RCA,33,0,,fresh,True,False,0.0,33,RCA_33bit_k0,896.3075466666653,83.64416666666668,12.576696666666646,0.0,0.0,0.0,0.0,12.608011666666664,1051.967312102776,False,33bit_exploration
+RCA,64,0,test,test,False,False,0.0,64,RCA_64bit_k0,1725.8010133333312,164.575,24.476576666666627,0.0,0.0,0.0,0.0,24.507891666666644,4028.23260491666,False,64bit_timing
+CLA,64,0,development,development,False,True,0.0,64,CLA_64bit_k0,2444.8447999999994,207.0,5.017500000000002,0.0,0.0,0.0,0.0,5.048815000000021,1038.6225000000004,True,64bit_timing

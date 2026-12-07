@@ -1,0 +1,20 @@
+\begin{tabular}{lllrrrrrrrr}
+\toprule
+Evaluation & Target & Model & N & MAE & RMSE & R2 & Log1p\_MAE & Selection\_Loss & Dummy\_Loss & Improvement\_vs\_dummy\_pct \\
+\midrule
+primary\_holdout & Area\_um2 & Extra\_Trees & 397 & 6.17297 & 14.5384 & 0.998648 & 0.0108559 & 6.17297 & 323.875 & 98.094 \\
+primary\_holdout & Power\_uW & Extra\_Trees & 397 & 0.594021 & 1.41281 & 0.998543 & 0.00950768 & 0.594021 & 30.2501 & 98.0363 \\
+primary\_holdout & Delay\_ns & Extra\_Trees & 397 & 0.101234 & 0.335002 & 0.997731 & 0.0151872 & 0.101234 & 5.90503 & 98.2856 \\
+primary\_holdout & Error\_Rate\_pct & Random\_Forest & 397 & 0.00310094 & 0.0230611 & 0.999999 & 4.24055e-05 & 0.00310094 & 6.55879 & 99.9527 \\
+primary\_holdout & MED & Extra\_Trees & 397 & 2.93543e+15 & 5.55492e+16 & 0.757008 & 0.0249189 & 0.0249189 & 8.67455 & 99.7127 \\
+primary\_holdout & NMED & Extra\_Trees & 397 & 7.52499e-05 & 0.000321322 & 0.998986 & 7.38988e-05 & 7.52499e-05 & 0.00267501 & 97.1869 \\
+primary\_holdout & Max\_Observed\_Error & Extra\_Trees & 397 & 1.61909e+16 & 2.89868e+17 & 0.62779 & 0.0274184 & 0.0274184 & 8.60916 & 99.6815 \\
+unseen\_width & Area\_um2 & Extra\_Trees & 357 & 93.8654 & 167.853 & 0.870423 & 0.197378 & 93.8654 & 392.193 & 76.0666 \\
+unseen\_width & Power\_uW & Extra\_Trees & 357 & 7.80403 & 13.8572 & 0.899203 & 0.17778 & 7.80403 & 36.8307 & 78.811 \\
+unseen\_width & Delay\_ns & Extra\_Trees & 357 & 1.19688 & 3.16613 & 0.8427 & 0.0933168 & 1.19688 & 6.94344 & 82.7624 \\
+unseen\_width & Error\_Rate\_pct & Random\_Forest & 357 & 2.21334 & 8.53186 & 0.785246 & 0.0309257 & 2.21334 & 5.36737 & 58.7629 \\
+unseen\_width & MED & Random\_Forest & 357 & 6.59947e+16 & 5.62994e+17 & 0.0611735 & 0.564714 & 0.564714 & 9.99126 & 94.3479 \\
+unseen\_width & NMED & Random\_Forest & 357 & 0.00331995 & 0.0207945 & 0.403703 & 0.00302834 & 0.00331995 & 0.0059622 & 44.3167 \\
+unseen\_width & Max\_Observed\_Error & Extra\_Trees & 357 & 1.30706e+17 & 1.09707e+18 & 0.260087 & 0.381631 & 0.381631 & 9.94009 & 96.1607 \\
+\bottomrule
+\end{tabular}

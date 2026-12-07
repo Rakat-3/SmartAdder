@@ -1,0 +1,165 @@
+{
+  "status": "MODEL_TRAINING_COMPLETED",
+  "development_rows": 1621,
+  "primary_test_rows_reserved": 397,
+  "holdout_labels_read": false,
+  "cv_folds": 5,
+  "cv_group_overlap": 0,
+  "features": [
+    "Architecture",
+    "Bit_Width",
+    "Approx_Bits",
+    "Approx_Ratio",
+    "Exact_Bits"
+  ],
+  "targets": [
+    "Area_um2",
+    "Power_uW",
+    "Delay_ns",
+    "Error_Rate_pct",
+    "MED",
+    "NMED",
+    "Max_Observed_Error"
+  ],
+  "candidate_models": [
+    "Dummy_Median",
+    "Linear_Regression",
+    "Random_Forest",
+    "Extra_Trees",
+    "MLP"
+  ],
+  "missing_optional_models": {
+    "XGBoost": "No module named 'xgboost'",
+    "LightGBM": "No module named 'lightgbm'"
+  },
+  "successful_target_model_pairs": 35,
+  "planned_target_model_pairs": 35,
+  "fit_failures": 0,
+  "convergence_warnings": 0,
+  "selected_models": [
+    {
+      "Target": "Area_um2",
+      "Model": "Extra_Trees",
+      "N": 1621,
+      "MAE": 8.1507235321,
+      "RMSE": 26.0870274855,
+      "R2": 0.9961149772,
+      "Log1p_MAE": 0.0304308577,
+      "Selection_Loss": 8.1507235321,
+      "Fit_seconds": 2.0744118,
+      "Dummy_Loss": 351.7450472548,
+      "Improvement_vs_dummy_pct": 97.6827751817,
+      "Selection_Metric": "MAE"
+    },
+    {
+      "Target": "Power_uW",
+      "Model": "Extra_Trees",
+      "N": 1621,
+      "MAE": 0.7272524535,
+      "RMSE": 1.8900185978,
+      "R2": 0.9976820493,
+      "Log1p_MAE": 0.0240688621,
+      "Selection_Loss": 0.7272524535,
+      "Fit_seconds": 1.9548628,
+      "Dummy_Loss": 32.980586058,
+      "Improvement_vs_dummy_pct": 97.7949074275,
+      "Selection_Metric": "MAE"
+    },
+    {
+      "Target": "Delay_ns",
+      "Model": "Extra_Trees",
+      "N": 1621,
+      "MAE": 0.1198317364,
+      "RMSE": 0.3424192184,
+      "R2": 0.9976667654,
+      "Log1p_MAE": 0.0200950501,
+      "Selection_Loss": 0.1198317364,
+      "Fit_seconds": 1.8770436,
+      "Dummy_Loss": 6.161442628,
+      "Improvement_vs_dummy_pct": 98.0551350766,
+      "Selection_Metric": "MAE"
+    },
+    {
+      "Target": "Error_Rate_pct",
+      "Model": "Random_Forest",
+      "N": 1621,
+      "MAE": 0.0136864769,
+      "RMSE": 0.1376133153,
+      "R2": 0.9999548799,
+      "Log1p_MAE": 0.0001747517,
+      "Selection_Loss": 0.0136864769,
+      "Fit_seconds": 2.5068586,
+      "Dummy_Loss": 6.1961320173,
+      "Improvement_vs_dummy_pct": 99.7791125675,
+      "Selection_Metric": "MAE"
+    },
+    {
+      "Target": "MED",
+      "Model": "Extra_Trees",
+      "N": 1621,
+      "MAE": 6663556302958200.0,
+      "RMSE": 1.727269603e+17,
+      "R2": 0.6082646829,
+      "Log1p_MAE": 0.0331710043,
+      "Selection_Loss": 0.0331710043,
+      "Fit_seconds": 1.936601,
+      "Dummy_Loss": 8.3909223524,
+      "Improvement_vs_dummy_pct": 99.6046798798,
+      "Selection_Metric": "Log1p_MAE"
+    },
+    {
+      "Target": "NMED",
+      "Model": "Extra_Trees",
+      "N": 1621,
+      "MAE": 0.003117093,
+      "RMSE": 0.0179334279,
+      "R2": 0.7487154053,
+      "Log1p_MAE": 0.0027141499,
+      "Selection_Loss": 0.003117093,
+      "Fit_seconds": 1.83145,
+      "Dummy_Loss": 0.0089699344,
+      "Improvement_vs_dummy_pct": 65.2495447381,
+      "Selection_Metric": "MAE"
+    },
+    {
+      "Target": "Max_Observed_Error",
+      "Model": "Extra_Trees",
+      "N": 1621,
+      "MAE": 1.474327969e+16,
+      "RMSE": 3.17685633e+17,
+      "R2": 0.6919890742,
+      "Log1p_MAE": 0.0368036444,
+      "Selection_Loss": 0.0368036444,
+      "Fit_seconds": 1.7808207,
+      "Dummy_Loss": 8.3771562594,
+      "Improvement_vs_dummy_pct": 99.5606666122,
+      "Selection_Metric": "Log1p_MAE"
+    }
+  ],
+  "model_directory": "C:\\SmartAdder_Project\\models\\model_training",
+  "tables_directory": "C:\\SmartAdder_Project\\results\\tables\\model_training",
+  "predictions_directory": "C:\\SmartAdder_Project\\results\\predictions\\model_training",
+  "figures_directory": "C:\\SmartAdder_Project\\results\\figures\\model_training",
+  "input_hashes": {
+    "X_train.csv": "e2e978f63a58df27272b2cca77ab6189168d8bb248fd6228c62c924e87a42bb7",
+    "y_train.csv": "b16ae3723f5a58ad9857c36002e84bb80c6fac5f3a2807577a52071a64118c3e",
+    "cv_folds.csv": "cff45425e03358fba7647c2dcdd5e8c0f4447a94e69574123a4e7462b71b312c",
+    "split_manifest.csv": "8ad117fa3dcbfa7a88b6717a0a5d888073e5115c8ff511097eed857a48ae48e2",
+    "feature_spec.json": "c43bab40585a813a30833574a6a48ce8a1fcc6f07fe1b9ca51ea88097d2b11ed"
+  },
+  "versions": {
+    "python": "3.14.7",
+    "sklearn": "1.9.1",
+    "numpy": "2.5.3",
+    "pandas": "3.0.6",
+    "joblib": "1.6.0"
+  },
+  "limitations": [
+    "Development CV scores after model selection may be optimistic; no holdout or width-challenge evaluation yet.",
+    "Fixed candidate hyperparameters; no exhaustive tuning.",
+    "Exact-zero rule applied to all models for known exact designs.",
+    "Independent error-target predictions may be inconsistent; validate in Notebook 05.",
+    "Group proxy is not a netlist equivalence proof; one synthesis corner; no physical validation.",
+    "Float64 approximation of large integer error distances."
+  ]
+}
